@@ -1,0 +1,8 @@
+site/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.tmp
+worker/.wrangler/
+worker/node_modules/
