@@ -1,0 +1,257 @@
+[
+ {
+  "id": "fr:2026-24149",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24149/heightened-import-disclosures-for-supply-chain-visibility-extension-of-comment-period",
+  "published": "2026-11-27",
+  "agency_en": "U.S. Customs and Border Protection (CBP)",
+  "agency_es": "Oficina de Aduanas y Protección Fronteriza (CBP)",
+  "doc_type_en": "Proposed Rule",
+  "doc_type_es": "Propuesta de regla",
+  "doc_number": "2026-24149",
+  "title_original": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
+  "lang_original": "en",
+  "title_en": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
+  "title_es": null,
+  "facts": {
+   "effective_on": "2026-09-02",
+   "comments_close_on": "2027-01-15",
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24149.pdf"
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": []
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-11-28T06:15:07+00:00",
+  "posted": {}
+ },
+ {
+  "id": "fr:2026-24147",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24147/agency-information-collection-activities-revision-exportation-of-used-self-propelled-vehicles",
+  "published": "2026-11-27",
+  "agency_en": "U.S. Customs and Border Protection (CBP)",
+  "agency_es": "Oficina de Aduanas y Protección Fronteriza (CBP)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24147",
+  "title_original": "Agency Information Collection Activities; Revision; Exportation of Used Self-Propelled Vehicles",
+  "lang_original": "en",
+  "title_en": "Agency Information Collection Activities; Revision; Exportation of Used Self-Propelled Vehicles",
+  "title_es": null,
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24147.pdf"
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": []
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-11-28T06:15:07+00:00",
+  "posted": {}
+ },
+ {
+  "id": "fr:2026-24076",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24076/extending-deadlines-for-submissions-by-importers-of-automobiles-qualifying-for-preferential-tariff",
+  "published": "2026-11-27",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24076",
+  "title_original": "Extending Deadlines for Submissions by Importers of Automobiles Qualifying for Preferential Tariff Treatment Under the USMCA To Determine U.S. Content",
+  "lang_original": "en",
+  "title_en": "Extending Deadlines for Submissions by Importers of Automobiles Qualifying for Preferential Tariff Treatment Under the USMCA To Determine U.S. Content",
+  "title_es": null,
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": "2026-11-27",
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24076.pdf"
+  },
+  "topics": [
+   "usmca",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": []
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-11-28T06:15:07+00:00",
+  "posted": {}
+ },
+ {
+  "id": "fr:2026-24035",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24035/united-states-mexico-canada-agreement-usmca-article-1012-binational-panel-review-notice-of-request",
+  "published": "2026-11-27",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24035",
+  "title_original": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
+  "lang_original": "en",
+  "title_en": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
+  "title_es": null,
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [
+    "2815.12.01"
+   ],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24035.pdf"
+  },
+  "topics": [
+   "usmca",
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": []
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-11-28T06:15:07+00:00",
+  "posted": {}
+ },
+ {
+  "id": "fr:2026-24034",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24034/united-states-mexico-canada-agreement-usmca-article-1012-binational-panel-review-notice-of-request",
+  "published": "2026-11-27",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24034",
+  "title_original": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
+  "lang_original": "en",
+  "title_en": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
+  "title_es": null,
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [
+    "7604.21.01"
+   ],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-24034.pdf"
+  },
+  "topics": [
+   "usmca",
+   "mexico"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": []
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-11-28T06:15:07+00:00",
+  "posted": {}
+ },
+ {
+  "id": "dof:5805623",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805623&fecha=27/11/2026",
+  "published": "2026-11-27",
+  "agency_en": "Mexico's Ministry of Economy (SE)",
+  "agency_es": "Secretaría de Economía (SE)",
+  "doc_type_en": "Evening edition",
+  "doc_type_es": "Edición vespertina",
+  "doc_number": "5805623",
+  "title_original": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
+  "lang_original": "es",
+  "title_en": null,
+  "title_es": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
+  "facts": {
+   "edition_en": "Evening edition",
+   "edition_es": "Edición vespertina",
+   "page": 10,
+   "hts_codes": []
+  },
+  "topics": [
+   "ad-cvd"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": []
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-11-28T06:15:07+00:00",
+  "posted": {}
+ },
+ {
+  "id": "dof:5805815",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5805815&fecha=27/11/2026",
+  "published": "2026-11-27",
+  "agency_en": "Mexico's Ministry of Economy (SE)",
+  "agency_es": "Secretaría de Economía (SE)",
+  "doc_type_en": "Evening edition",
+  "doc_type_es": "Edición vespertina",
+  "doc_number": "5805815",
+  "title_original": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
+  "lang_original": "es",
+  "title_en": null,
+  "title_es": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
+  "facts": {
+   "edition_en": "Evening edition",
+   "edition_es": "Edición vespertina",
+   "page": 10,
+   "hts_codes": []
+  },
+  "topics": [
+   "ad-cvd"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": []
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-11-28T06:15:07+00:00",
+  "posted": {}
+ }
+]

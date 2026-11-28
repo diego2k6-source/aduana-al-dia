@@ -1,0 +1,714 @@
+{
+ "9903.05.01": {
+  "htsno": "9903.05.01",
+  "description": "Except for products described in headings 9903.05.02–9903.05.09, articles the product of Brazil, as provided for in subdivision (a) of U.S. note 50 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 25%",
+  "special": "The duty provided in the applicable subheading + 25%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.02": {
+  "htsno": "9903.05.02",
+  "description": "Articles the product of Brazil that (1) were loaded onto a vessel at the port of loading and in transit on the final mode of transit prior to entry into the United States before 12:01 a.m. eastern time on July 22, 2026; and (2) are entered for consumption, or withdrawn from warehouse for consumption, before 12:01 a.m. eastern time on July 29, 2026",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.03": {
+  "htsno": "9903.05.03",
+  "description": "Articles the product of Brazil, as provided for in subdivision (a)(ii) of U.S. note 50 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.04": {
+  "htsno": "9903.05.04",
+  "description": "Articles the product of Brazil, as provided for in subdivision (a)(iii) of U.S. note 50 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.05": {
+  "htsno": "9903.05.05",
+  "description": "Articles of civil aircraft (all aircraft other than military aircraft); their engines, parts and components; their other parts, components and subassemblies; and ground flight simulators and their parts and components of Brazil, as provided for in subdivision (a)(iv) of U.S. note 50 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.06": {
+  "htsno": "9903.05.06",
+  "description": "Articles the product of Brazil that are articles for use in pharmaceutical applications, as provided for in subdivision (a)(v) of U.S. note 50 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.07": {
+  "htsno": "9903.05.07",
+  "description": "Articles of aluminum, of steel, or of copper or derivative aluminum or steel articles; passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans, and cargo vans) and light trucks; parts of passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans, and cargo vans) and light trucks; medium- and heavy-duty vehicles; parts of medium- and heavy-duty vehicles; wood products; patented pharmaceutical articles; and semiconductor articles, of Brazil, as provided in subdivision (a)(vi) of U.S. note 50 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.08": {
+  "htsno": "9903.05.08",
+  "description": "Articles the product of Brazil that are donations by persons subject to the jurisdiction of the United States, such as food, clothing and medicine, intended to be used to relieve human suffering",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.09": {
+  "htsno": "9903.05.09",
+  "description": "Articles the product of Brazil that are informational materials, including but not limited to publications, films, posters, phonograph records, photographs, microfilms, microfiche, tapes, compact disks, CD ROMs, artworks and news wire feeds",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.20": {
+  "htsno": "9903.05.20",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Algeria, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.21": {
+  "htsno": "9903.05.21",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Angola, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.22": {
+  "htsno": "9903.05.22",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.10–9903.06.11, articles the product of Argentina, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.23": {
+  "htsno": "9903.05.23",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Australia, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": ""
+ },
+ "9903.05.24": {
+  "htsno": "9903.05.24",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of the Bahamas, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.25": {
+  "htsno": "9903.05.25",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Bahrain, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.26": {
+  "htsno": "9903.05.26",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.12–9903.06.13, articles the product of Bangladesh, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.27": {
+  "htsno": "9903.05.27",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Brazil, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.28": {
+  "htsno": "9903.05.28",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.02–9903.06.03, articles the product of Cambodia, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.29": {
+  "htsno": "9903.05.29",
+  "description": "Except for products described in headings 9903.05.85–9903.05.93, articles the product of Canada, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.30": {
+  "htsno": "9903.05.30",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Chile, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.31": {
+  "htsno": "9903.05.31",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of China, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.32": {
+  "htsno": "9903.05.32",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Colombia, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.33": {
+  "htsno": "9903.05.33",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.95, articles the product of Costa Rica, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.34": {
+  "htsno": "9903.05.34",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.95, articles the product of Dominican Republic, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.35": {
+  "htsno": "9903.05.35",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.18–9903.06.19, articles the product of Ecuador, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.36": {
+  "htsno": "9903.05.36",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Egypt, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.37": {
+  "htsno": "9903.05.37",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, 9903.05.95 and 9903.06.07–9903.06.09, articles the product of El Salvador, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.38": {
+  "htsno": "9903.05.38",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.97, articles the product of a member state of the European Union, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 equal to or greater than 10 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.39": {
+  "htsno": "9903.05.39",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.97, articles the product of a member state of the European Union, with an <i>ad valorem</i> (or <i>ad valorem </i>equivalent) rate of duty under column 1 less than 10 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "10%",
+  "special": "10%",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.40": {
+  "htsno": "9903.05.40",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, 9903.05.95 and 9903.06.04–9903.06.06, articles the product of Guatemala, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.41": {
+  "htsno": "9903.05.41",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Guyana, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.42": {
+  "htsno": "9903.05.42",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.95, articles the product of Honduras, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.43": {
+  "htsno": "9903.05.43",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Hong Kong, China, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.44": {
+  "htsno": "9903.05.44",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of India, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.45": {
+  "htsno": "9903.05.45",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.16–9903.06.17, articles the product of Indonesia, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.46": {
+  "htsno": "9903.05.46",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Iraq, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.47": {
+  "htsno": "9903.05.47",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Israel, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.48": {
+  "htsno": "9903.05.48",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Japan, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 equal to or greater than 12.5 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.49": {
+  "htsno": "9903.05.49",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Japan, with an <i>ad valorem </i>(or <i>ad valorem</i> equivalent) rate of duty under column 1 less than 12.5 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "12.5%",
+  "special": "12.5%",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.50": {
+  "htsno": "9903.05.50",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.20–9903.06.21, articles the product of Jordan, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.51": {
+  "htsno": "9903.05.51",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Kazakhstan, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.52": {
+  "htsno": "9903.05.52",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Kuwait, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.53": {
+  "htsno": "9903.05.53",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Libya, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": ""
+ },
+ "9903.05.54": {
+  "htsno": "9903.05.54",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.99–9903.06.01, articles the product of Malaysia, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": ""
+ },
+ "9903.05.55": {
+  "htsno": "9903.05.55",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.94, articles the product of Mexico, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.56": {
+  "htsno": "9903.05.56",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Morocco, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.57": {
+  "htsno": "9903.05.57",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of New Zealand, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.58": {
+  "htsno": "9903.05.58",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.95, articles the product of Nicaragua, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.59": {
+  "htsno": "9903.05.59",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Nigeria, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.60": {
+  "htsno": "9903.05.60",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Norway, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.61": {
+  "htsno": "9903.05.61",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Oman, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.62": {
+  "htsno": "9903.05.62",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Pakistan, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.63": {
+  "htsno": "9903.05.63",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Peru, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.64": {
+  "htsno": "9903.05.64",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of the Philippines, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.65": {
+  "htsno": "9903.05.65",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Qatar, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.66": {
+  "htsno": "9903.05.66",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Russia, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading + 12.5%",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.67": {
+  "htsno": "9903.05.67",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Saudi Arabia, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.68": {
+  "htsno": "9903.05.68",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Singapore, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.69": {
+  "htsno": "9903.05.69",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of South Africa, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.70": {
+  "htsno": "9903.05.70",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of South Korea, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 equal to or greater than 12.5 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.71": {
+  "htsno": "9903.05.71",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of South Korea, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 less than 12.5 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "12.5%",
+  "special": "12.5%",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.72": {
+  "htsno": "9903.05.72",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Sri Lanka, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.73": {
+  "htsno": "9903.05.73",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.98, articles the product of Switzerland, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 equal to or greater than 12.5 percent, as provided for in U.S. note 52 to this subchapter .",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.74": {
+  "htsno": "9903.05.74",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.98, articles the product of Switzerland, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 less than 12.5 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "12.5%",
+  "special": "12.5%",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.75": {
+  "htsno": "9903.05.75",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.14–9903.06.15, articles the product of Taiwan, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 equal to or greater than 10 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.76": {
+  "htsno": "9903.05.76",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.06.14–9903.06.15, articles the product of Taiwan, with an <i>ad valorem</i> (or <i>ad valorem</i> equivalent) rate of duty under column 1 less than 10 percent, as provided for in U.S. note 52 to this subchapter",
+  "general": "10%",
+  "special": "10%",
+  "other": "No change",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.77": {
+  "htsno": "9903.05.77",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Thailand, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.78": {
+  "htsno": "9903.05.78",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Trinidad and Tobago, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.79": {
+  "htsno": "9903.05.79",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Türkiye, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.80": {
+  "htsno": "9903.05.80",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of the United Arab Emirates, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.81": {
+  "htsno": "9903.05.81",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92 and 9903.05.96, articles the product of the United Kingdom, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 10%",
+  "special": "The duty provided in the applicable subheading + 10%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.82": {
+  "htsno": "9903.05.82",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Uruguay, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1"
+ },
+ "9903.05.83": {
+  "htsno": "9903.05.83",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Venezuela, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.84": {
+  "htsno": "9903.05.84",
+  "description": "Except for products described in headings 9903.05.85–9903.05.92, articles the product of Vietnam, as provided for in U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading + 12.5%",
+  "special": "The duty provided in the applicable subheading + 12.5%",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.85": {
+  "htsno": "9903.05.85",
+  "description": "Articles that (1) were loaded onto a vessel at the port of loading and in transit on the final mode of transit prior to entry into the United States before 12:01 a.m. eastern time on July 24, 2026; and (2) are entered for consumption, or withdrawn from warehouse for consumption, before 12:01 a.m. eastern time on July 28, 2026",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.86": {
+  "htsno": "9903.05.86",
+  "description": "Articles provided for in subdivision (b) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.87": {
+  "htsno": "9903.05.87",
+  "description": "Articles provided for in subdivision (c) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.88": {
+  "htsno": "9903.05.88",
+  "description": "Articles of civil aircraft (all aircraft other than military aircraft); their engines, parts and components; their other parts, components and subassemblies; and ground flight simulators and their parts and components, as provided for in subdivision (d) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.89": {
+  "htsno": "9903.05.89",
+  "description": "Articles for use in pharmaceutical applications, as provided for in subdivision (e) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.90": {
+  "htsno": "9903.05.90",
+  "description": "Articles of aluminum, of steel or of copper or derivative aluminum or steel articles; passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; parts of passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; medium- and heavy-duty vehicles; parts of medium- and heavy-duty vehicles; wood products; patented pharmaceutical articles; and semiconductor articles, as provided in subdivision (f) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.91": {
+  "htsno": "9903.05.91",
+  "description": "Articles that are donations by persons subject to the jurisdiction of the United States, such as food, clothing and medicine, intended to be used to relieve human suffering",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.92": {
+  "htsno": "9903.05.92",
+  "description": "Articles that are informational materials, including but not limited to publications, films, posters, phonograph records, photographs, microfilms, microfiche, tapes, compact disks, CD ROMs, artworks and news wire feeds",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.93": {
+  "htsno": "9903.05.93",
+  "description": "Articles the product of Canada, as provided for in subdivision (g) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.94": {
+  "htsno": "9903.05.94",
+  "description": "Articles the product of Mexico, as provided for in subdivision (h) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.95": {
+  "htsno": "9903.05.95",
+  "description": "Articles of textiles or apparel the product of Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras or Nicaragua, as provided for in subdivision (i) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.96": {
+  "htsno": "9903.05.96",
+  "description": "Articles the product of the United Kingdom, as provided for in subdivision (j)(1) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.97": {
+  "htsno": "9903.05.97",
+  "description": "Articles the product of a member state of the European Union, as provided for in subdivision (j)(2) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.98": {
+  "htsno": "9903.05.98",
+  "description": "Articles the product of Switzerland, as provided for in subdivision (j)(3) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ },
+ "9903.05.99": {
+  "htsno": "9903.05.99",
+  "description": "Articles the product of Malaysia, as provided for in subdivision (j)(4)(i) of U.S. note 52 to this subchapter",
+  "general": "The duty provided in the applicable subheading",
+  "special": "The duty provided in the applicable subheading",
+  "other": "The duty provided in the applicable subheading",
+  "footnotes": "See chapter 99 statistical note 1."
+ }
+}
