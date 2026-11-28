@@ -175,6 +175,24 @@ class ComposeTests(unittest.TestCase):
         self.assertEqual(text.count("Heading 9903.05.94"), 1)
 
 
+class RetranslateTests(unittest.TestCase):
+    def test_review_items_get_retranslated_when_a_key_exists(self):
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            s = settings(Path(tmp))
+            s.raw = dict(RAW, sources={k: dict(v, enabled=False) for k, v in RAW["sources"].items()})
+            s.secrets = {"GROQ_API_KEY": "test"}
+            store = Store(s.data_dir)
+            item = federal_register.to_item(FR_DOC, RAW)
+            item.update(status="review", review_reason="translation missing", posted={})
+            store.add(item)
+            good = "Aviso de acción: aranceles de la Sección 301 a productos de México no ingresados bajo el T-MEC (partida 9903.05.94)"
+            with mock.patch("aduana.pipeline.translate", return_value=(good, {"provider": "groq", "validated": True})):
+                pipeline.ingest(s, store, log=lambda *_: None)
+            self.assertEqual(store.get("fr:2026-16001")["status"], "ready")
+            self.assertEqual(store.get("fr:2026-16001")["title_es"], good)
+
+
 class PipelineStatusTests(unittest.TestCase):
     def test_modes(self):
         item = {"id": "x"}

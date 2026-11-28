@@ -112,6 +112,24 @@ def ingest(settings: Settings, store: Store, log=print) -> tuple[list[dict], lis
         new_items.append(item)
         store.add(item)
 
+    # Retry items still missing a translation (a provider was down, or no key existed yet).
+    for item in store.items:
+        if budget <= 0 or not providers:
+            break
+        if item.get("status") != "review" or item.get("force_review"):
+            continue
+        direction = _needs_translation(item)
+        if not direction:
+            continue
+        src, tgt = direction
+        budget -= 1
+        text, meta = translate(item["title_original"], src, tgt, settings.secrets, log=log)
+        item["translation"] = meta
+        if text:
+            item[f"title_{tgt}"] = text
+            item["status"], item["review_reason"] = _status(item, True, settings.publish_mode)
+            log(f"retranslated {item['id']} via {meta['provider']} -> {item['status']}")
+
     store.state["last_ingest_at"] = utc_now_iso()
     store.state["last_ingest_errors"] = errors
     return new_items, errors
