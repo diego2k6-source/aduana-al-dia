@@ -123,6 +123,10 @@ def send(settings: Settings, store: Store, force: bool = False, log=print) -> in
             log(f"digest: outside send window {lo}:00–{hi}:00 local")
             return 0
     items = pending_items(store)
+    if not items and force:
+        # Manual test resend: reuse the most recent published items.
+        items = sorted(store.by_status("ready"), key=lambda i: i.get("published") or "", reverse=True)[:5]
+        log(f"digest: forced resend of {len(items)} recent items")
     if not items:
         log("digest: no new items; nothing sent")
         return 0
