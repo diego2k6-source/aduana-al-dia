@@ -23,6 +23,10 @@ on:
         type: boolean
         required: false
         default: false
+      digest_test_to:
+        description: "Also send a test digest to this one address (e.g. a mail-tester.com address)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -71,6 +75,7 @@ jobs:
       APPROVE_IDS: ${{ inputs.approve_ids }}
       REJECT_IDS: ${{ inputs.reject_ids }}
       FORCE_DIGEST: ${{ inputs.force_digest }}
+      DIGEST_TEST_TO: ${{ inputs.digest_test_to }}
 
     steps:
       - uses: actions/checkout@v5
@@ -108,6 +113,7 @@ jobs:
       - name: Email digest (paid subscribers)
         run: |
           if [ "$FORCE_DIGEST" = "true" ]; then python -m aduana digest --force; else python -m aduana digest; fi
+          if [ -n "$DIGEST_TEST_TO" ]; then python -m aduana digest --test-to "$DIGEST_TEST_TO"; fi
 
       - name: Post to social platforms
         run: python -m aduana post

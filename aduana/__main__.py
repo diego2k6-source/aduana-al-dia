@@ -97,6 +97,9 @@ def cmd_post(settings, store, args) -> int:
 
 
 def cmd_digest(settings, store, args) -> int:
+    if args.test_to:
+        digest.send_test(settings, store, args.test_to)
+        return 0
     digest.send(settings, store, force=args.force)
     return 0
 
@@ -159,7 +162,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("retranslate"); p.add_argument("ids", nargs="+")
     sub.add_parser("build")
     p = sub.add_parser("post"); p.add_argument("--only", nargs="*")
-    p = sub.add_parser("digest"); p.add_argument("--force", action="store_true")
+    p = sub.add_parser("digest"); p.add_argument("--force", action="store_true"); p.add_argument("--test-to", default="")
     p = sub.add_parser("notify-failure"); p.add_argument("--message", default="")
     sub.add_parser("tokens")
     sub.add_parser("status")

@@ -106,6 +106,22 @@ def message_payload(settings: Settings, sub: dict, subject: str, html: str, text
     return payload
 
 
+def send_test(settings: Settings, store: Store, to_email: str, log=print) -> int:
+    """Send the latest digest to one address (e.g. a mail-tester.com inbox). Touches no state."""
+    s = settings.secrets
+    items = sorted(store.by_status("ready"), key=lambda i: i.get("published") or "", reverse=True)[:5]
+    if not items:
+        log("digest test: no published items to send")
+        return 0
+    unsub = f"{s['WORKER_URL'].rstrip('/')}/unsubscribe"
+    subject, html, text = render(items, "both", settings, unsub)
+    http.post_json("https://api.brevo.com/v3/smtp/email",
+                   message_payload(settings, {"email": to_email, "unsubscribe_url": unsub}, subject, html, text),
+                   headers={"api-key": s["BREVO_API_KEY"]})
+    log(f"digest test: {len(items)} items sent to the test address")
+    return 1
+
+
 def send(settings: Settings, store: Store, force: bool = False, log=print) -> int:
     s = settings.secrets
     needed = ["WORKER_URL", "INTERNAL_API_TOKEN", "BREVO_API_KEY", "DIGEST_FROM_EMAIL", "BUSINESS_POSTAL_ADDRESS"]
