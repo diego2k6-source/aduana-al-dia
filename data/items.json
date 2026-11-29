@@ -84,6 +84,10 @@
    "telegram": {
     "at": "2026-11-29T04:28:43+00:00",
     "id": "3"
+   },
+   "bluesky": {
+    "at": "2026-11-29T05:05:00+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3ggy4ocyc2k"
    }
   },
   "approved_at": "2026-11-29T04:28:39+00:00"
@@ -131,6 +135,10 @@
    "telegram": {
     "at": "2026-11-29T04:28:44+00:00",
     "id": "4"
+   },
+   "bluesky": {
+    "at": "2026-11-29T05:05:03+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3ggy7mpw622"
    }
   },
   "approved_at": "2026-11-29T04:28:39+00:00"
@@ -180,6 +188,10 @@
    "telegram": {
     "at": "2026-11-29T04:28:45+00:00",
     "id": "5"
+   },
+   "bluesky": {
+    "at": "2026-11-29T05:05:05+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3ggybxped2x"
    }
   },
   "approved_at": "2026-11-29T04:28:39+00:00"
@@ -232,6 +244,10 @@
    "telegram": {
     "at": "2026-11-29T04:28:46+00:00",
     "id": "6"
+   },
+   "bluesky": {
+    "at": "2026-11-29T05:05:07+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3ggye2wru2k"
    }
   },
   "approved_at": "2026-11-29T04:28:39+00:00"
