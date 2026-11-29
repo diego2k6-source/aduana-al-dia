@@ -206,7 +206,7 @@ def telegram_html(item: dict, brand: dict, link: str, limit: int) -> str:
 def bluesky_text(item: dict, link: str, limit: int = 300) -> tuple[str, dict | None]:
     """Text plus a link facet with UTF-8 byte offsets, as the AT Protocol requires."""
     f = item.get("facts", {})
-    date_line = f"📅 {both_dates(f['effective_on'])}" if f.get("effective_on") else ""
+    date_line = f"📅 Effective / En vigor: {both_dates(f['effective_on'])}" if f.get("effective_on") else ""
 
     def build(title_limit):
         parts = [f"{flag} {text}" for flag, text in title_lines(item, title_limit)]
