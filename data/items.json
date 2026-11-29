@@ -77,10 +77,16 @@
     }
    ]
   },
-  "status": "review",
+  "status": "ready",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-28T06:15:07+00:00",
-  "posted": {}
+  "posted": {
+   "telegram": {
+    "at": "2026-11-29T04:28:43+00:00",
+    "id": "3"
+   }
+  },
+  "approved_at": "2026-11-29T04:28:39+00:00"
  },
  {
   "id": "fr:2026-24147",
@@ -118,10 +124,16 @@
     }
    ]
   },
-  "status": "review",
+  "status": "ready",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-28T06:15:07+00:00",
-  "posted": {}
+  "posted": {
+   "telegram": {
+    "at": "2026-11-29T04:28:44+00:00",
+    "id": "4"
+   }
+  },
+  "approved_at": "2026-11-29T04:28:39+00:00"
  },
  {
   "id": "fr:2026-24076",
@@ -161,10 +173,16 @@
     }
    ]
   },
-  "status": "review",
+  "status": "ready",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-28T06:15:07+00:00",
-  "posted": {}
+  "posted": {
+   "telegram": {
+    "at": "2026-11-29T04:28:45+00:00",
+    "id": "5"
+   }
+  },
+  "approved_at": "2026-11-29T04:28:39+00:00"
  },
  {
   "id": "fr:2026-24035",
@@ -207,10 +225,16 @@
     }
    ]
   },
-  "status": "review",
+  "status": "ready",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-28T06:15:07+00:00",
-  "posted": {}
+  "posted": {
+   "telegram": {
+    "at": "2026-11-29T04:28:46+00:00",
+    "id": "6"
+   }
+  },
+  "approved_at": "2026-11-29T04:28:39+00:00"
  },
  {
   "id": "fr:2026-24034",
@@ -292,10 +316,11 @@
     }
    ]
   },
-  "status": "review",
+  "status": "ready",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-28T06:15:07+00:00",
-  "posted": {}
+  "posted": {},
+  "approved_at": "2026-11-29T04:28:39+00:00"
  },
  {
   "id": "dof:5805815",
