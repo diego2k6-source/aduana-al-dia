@@ -13,7 +13,7 @@ from email.utils import format_datetime
 from html import escape
 from urllib.parse import urlparse
 
-from . import cards
+from . import cards, legal
 from .compose import LABELS, fact_lines, item_page_url, slug, title, title_with_note
 from .config import Settings
 from .store import Store
@@ -35,7 +35,7 @@ body.only-en .es,body.only-es .en{display:none}
 .item .meta{color:var(--muted);font-size:14px;margin:0 0 6px}.badge{display:inline-block;font-size:12px;font-weight:600;background:var(--panel);color:#fff;border-radius:10px;padding:1px 8px;margin-right:6px}
 .facts{margin:8px 0 0;padding-left:18px;color:var(--ink);font-size:15px}.note{color:var(--muted);font-size:13px}
 .cta{background:var(--navy);color:#fff;border-radius:12px;padding:18px 20px;margin:0 0 20px}.cta a.btn{display:inline-block;background:var(--amber);color:var(--navy);font-weight:700;padding:8px 16px;border-radius:8px;text-decoration:none;margin-top:8px}
-footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:13px}
+footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:13px}footer .links{margin:0 0 10px}footer .links a{color:var(--muted)}.item h3{font-size:15px;margin:14px 0 4px}
 a{color:#1f5fbf}
 """
 
@@ -68,7 +68,8 @@ def _page(settings: Settings, body: str, page_title: str, description: str, cano
 <button data-l="both" aria-pressed="true">EN + ES</button><button data-l="en">English</button><button data-l="es">Español</button></div>
 {body}
 </main>
-<footer><p class="en">{escape(brand['disclaimer_en'])} Sources: Federal Register, Diario Oficial de la Federación (SIDOF), USITC HTS. Mexican DOF texts are linked, not reproduced.</p>
+<footer><nav class="links"><a href="{settings.site_url or '.'}/#pricing">Pricing · Precio</a> · <a href="{settings.site_url or '.'}/terms.html">Terms · Términos</a> · <a href="{settings.site_url or '.'}/privacy.html">Privacy · Privacidad</a> · <a href="{settings.site_url or '.'}/refunds.html">Refunds · Reembolsos</a> · <a href="{settings.site_url or '.'}/contact.html">Contact · Contacto</a></nav>
+<p class="en">{escape(brand['disclaimer_en'])} Sources: Federal Register, Diario Oficial de la Federación (SIDOF), USITC HTS. Mexican DOF texts are linked, not reproduced.</p>
 <p class="es">{escape(brand['disclaimer_es'])} Fuentes: Federal Register, Diario Oficial de la Federación (SIDOF), USITC HTS. Los textos del DOF se enlazan, no se reproducen.</p></footer>
 <script>{LANG_JS}</script></body></html>
 """
@@ -94,16 +95,23 @@ def _item_block(item: dict, settings: Settings, heading_link: bool = True) -> st
 
 
 def _cta(settings: Settings) -> str:
+    """Pricing box. Always shown (payment processors review that prices are visible);
+    the Subscribe button appears only once a live payment link is configured."""
     link = settings.secrets.get("PAYMENT_LINK_URL")
-    if not link:
-        return ""
     d = settings.raw.get("digest", {})
+    base = settings.site_url or "."
+    button = (
+        f'<a class="btn" href="{escape(link)}">Subscribe · Suscribirse</a>' if link
+        else '<p class="en"><em>Subscriptions open soon.</em></p><p class="es"><em>Suscripciones disponibles pronto.</em></p>'
+    )
     return (
-        f'<section class="cta"><p class="en"><strong>{escape(d.get("price_label_en", ""))}</strong>. '
-        "Every change from the Federal Register, Mexico's DOF and the HTS, in your inbox each morning.</p>"
+        f'<section class="cta" id="pricing"><p class="en"><strong>{escape(d.get("price_label_en", ""))}</strong>. '
+        "Every change from the Federal Register, Mexico's DOF and the HTS, in your inbox each morning. "
+        f'Cancel anytime. <a style="color:#f5b041" href="{base}/refunds.html">Refunds &amp; cancellation</a>.</p>'
         f'<p class="es"><strong>{escape(d.get("price_label_es", ""))}</strong>. '
-        "Cada cambio del Federal Register, el DOF y la HTS, en su correo cada mañana.</p>"
-        f'<a class="btn" href="{escape(link)}">Subscribe · Suscribirse</a></section>'
+        "Cada cambio del Federal Register, el DOF y la HTS, en su correo cada mañana. "
+        f'Cancele cuando quiera. <a style="color:#f5b041" href="{base}/refunds.html">Reembolsos y cancelación</a>.</p>'
+        f"{button}</section>"
     )
 
 
@@ -158,6 +166,17 @@ def build(settings: Settings, store: Store, log=print) -> list[dict]:
         html = _page(settings, _cta(settings) + _item_block(item, settings, heading_link=False),
                      page_title, title(item, "en")[0], item_page_url(item, settings.site_url))
         (out / "i" / f"{slug(item['id'])}.html").write_text(html, encoding="utf-8")
+
+    d = settings.raw.get("digest", {})
+    for slug_name, (page_title, page_body) in legal.pages(
+        brand, d.get("price_label_en", ""), d.get("price_label_es", ""),
+        settings.secrets.get("CONTACT_EMAIL", ""), settings.secrets.get("CUSTOMER_PORTAL_URL", ""),
+    ).items():
+        (out / f"{slug_name}.html").write_text(
+            _page(settings, page_body, f"{page_title} · {brand['name']}", brand["tagline_en"],
+                  f"{settings.site_url}/{slug_name}.html" if settings.site_url else ""),
+            encoding="utf-8",
+        )
 
     (out / "feed.xml").write_text(_rss(settings, ready, "en"), encoding="utf-8")
     (out / "feed.es.xml").write_text(_rss(settings, ready, "es"), encoding="utf-8")

@@ -48,6 +48,7 @@ jobs:
       DIGEST_REPLY_TO: ${{ vars.DIGEST_REPLY_TO }}
       PAYMENT_LINK_URL: ${{ vars.PAYMENT_LINK_URL }}
       CUSTOMER_PORTAL_URL: ${{ vars.CUSTOMER_PORTAL_URL }}
+      CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
