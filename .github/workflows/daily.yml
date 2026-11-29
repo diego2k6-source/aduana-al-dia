@@ -94,6 +94,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4.169.0"
           command: deploy --assets site --name ${{ vars.CF_SITE_NAME }} --compatibility-date 2026-11-01
 
       - name: Email digest (paid subscribers)
