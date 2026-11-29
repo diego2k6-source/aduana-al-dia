@@ -87,13 +87,14 @@ jobs:
       - name: Build site and cards
         run: python -m aduana build
 
-      - name: Deploy site to Cloudflare Pages
-        if: env.CF_DEPLOY_TOKEN != '' && vars.CF_PAGES_PROJECT != ''
+      # Static site served by a Cloudflare Worker with static assets (free plan).
+      - name: Deploy site to Cloudflare
+        if: env.CF_DEPLOY_TOKEN != '' && vars.CF_SITE_NAME != ''
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy site --project-name=${{ vars.CF_PAGES_PROJECT }} --branch=main --commit-dirty=true
+          command: deploy --assets site --name ${{ vars.CF_SITE_NAME }} --compatibility-date 2026-11-01
 
       - name: Email digest (paid subscribers)
         run: python -m aduana digest

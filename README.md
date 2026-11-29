@@ -2,7 +2,7 @@
 
 Facts-only, bilingual (English/Spanish) alerts on U.S. and Mexico trade-rule changes for the Laredo corridor. Every alert is a fact copied from an official record (title, document number, effective date, comment deadline, HTS line, old vs. new duty text) with a link to that record. Nothing is interpreted, so the system can run unattended.
 
-It costs $0/month: GitHub Actions, Cloudflare Pages + Workers + D1, free LLM tiers (only for translating titles), Stripe (fees per sale, no monthly fee), Brevo free email, and free social APIs.
+It costs $0/month: GitHub Actions, Cloudflare Workers (static site + API) + D1, free LLM tiers (only for translating titles), Stripe (fees per sale, no monthly fee), Brevo free email, and free social APIs.
 
 ## How it works
 
@@ -16,7 +16,7 @@ USITC HTS REST diff ──┘   keywords            (Groq → Gemini →    (num
            ┌────────────────────────┴───────────────────────┐
            ▼                        ▼                       ▼
   static site + JPEG cards   Telegram · Facebook ·   paid daily email digest
-  (Cloudflare Pages)         Instagram · Threads ·   (Brevo; subscribers from
+  (Cloudflare Workers)       Instagram · Threads ·   (Brevo; subscribers from
                              Bluesky                  Worker + D1 via Stripe)
 ```
 
@@ -47,8 +47,8 @@ Switch modes with the repo variable `PUBLISH_MODE`.
 2. Under **Settings → Actions → General → Workflow permissions**, select "Read and write" so the bot can commit `data/`.
 
 ### 2. Cloudflare (free plan)
-1. **Pages:** create a project with Direct Upload, for example `aduana-al-dia`. Then set repo variables `CF_PAGES_PROJECT=aduana-al-dia` and `SITE_URL=https://aduana-al-dia.pages.dev`, or your custom domain.
-2. **API token:** create one with *Cloudflare Pages: Edit*, *Workers Scripts: Edit* and *D1: Edit*. Save it as secret `CLOUDFLARE_API_TOKEN`, and your account id as secret `CLOUDFLARE_ACCOUNT_ID`.
+1. **Site:** the static site deploys as a Worker with static assets (`wrangler deploy --assets site`), which is free. Set repo variables `CF_SITE_NAME=aduana-al-dia` and `SITE_URL=https://aduana-al-dia.<your-subdomain>.workers.dev`, or your custom domain.
+2. **API token:** create one from the *Edit Cloudflare Workers* template plus *D1: Edit*. Save it as secret `CLOUDFLARE_API_TOKEN`, and your account id as secret `CLOUDFLARE_ACCOUNT_ID`.
 3. **D1:** `npx wrangler d1 create aduana-al-dia`, then paste the id into `worker/wrangler.toml`.
 4. **Worker secrets** (run in `worker/`):
    - `npx wrangler secret put STRIPE_WEBHOOK_SECRET`
@@ -90,7 +90,7 @@ Set the variable `GRAPH_API_VERSION` (default `v23.0`) when Meta retires it.
 - WhatsApp broadcasts: charged per message.
 
 ## Schedule
-- `daily`: runs around 7:17 am and 5:47 pm Laredo time. Steps: approve/reject → ingest → build site and cards → deploy Pages → email digest (morning window, once a day) → post (up to `max_posts_per_run` per platform) → commit `data/`. The commit also keeps scheduled workflows from being auto-disabled after 60 days. Any failure messages the owner on Telegram.
+- `daily`: runs around 7:17 am and 5:47 pm Laredo time. Steps: approve/reject → ingest → build site and cards → deploy site → email digest (morning window, once a day) → post (up to `max_posts_per_run` per platform) → commit `data/`. The commit also keeps scheduled workflows from being auto-disabled after 60 days. Any failure messages the owner on Telegram.
 - `weekly`: Threads token upkeep.
 - `tests`: unit tests plus a Worker syntax check on every push.
 - `worker`: deploys the Worker and applies D1 migrations when `worker/` changes.
