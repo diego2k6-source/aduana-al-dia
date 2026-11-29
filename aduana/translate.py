@@ -13,9 +13,35 @@ LANG_NAME = {"en": "English", "es": "Mexican Spanish"}
 M2M_LANG = {"en": "english", "es": "spanish"}
 
 
+# Customs terms where a literal translation changes the legal meaning.
+GLOSSARY = {
+    ("es", "en"): [
+        ("país de procedencia", "country of shipment"),
+        ("país de origen", "country of origin"),
+        ("originarias de", "originating in"),
+        ("cuotas compensatorias", "countervailing duties (cuotas compensatorias)"),
+        ("aceros planos recubiertos", "coated flat steel"),
+        ("pedimento", "customs entry (pedimento)"),
+        ("agente aduanal", "customs broker (agente aduanal)"),
+        ("Reglas Generales de Comercio Exterior", "General Foreign Trade Rules (RGCE)"),
+        ("T-MEC", "USMCA (T-MEC)"),
+    ],
+    ("en", "es"): [
+        ("USMCA", "T-MEC"),
+        ("country of origin", "país de origen"),
+        ("antidumping duty", "cuota compensatoria (antidumping)"),
+        ("countervailing duty", "cuota compensatoria (subvenciones)"),
+        ("customs broker", "agente aduanal"),
+    ],
+}
+
+
 def _system_prompt(src: str, tgt: str) -> str:
+    glossary = "; ".join(f'"{a}" -> "{b}"' for a, b in GLOSSARY.get((src, tgt), []))
     return (
-        f"You translate official government document titles from {LANG_NAME[src]} to {LANG_NAME[tgt]}. "
+        f"You translate official government document titles from {LANG_NAME[src]} to {LANG_NAME[tgt]} "
+        "for customs brokers and importers. Use standard customs and trade-law terminology. "
+        f"Mandatory glossary: {glossary}. "
         "Output only the translated title on one line. Keep every number, date, tariff code, "
         "document number, acronym and law name exactly as written. Do not add, explain or summarize."
     )

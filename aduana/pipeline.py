@@ -92,9 +92,21 @@ def ingest(settings: Settings, store: Store, log=print) -> tuple[list[dict], lis
         log("translate: no LLM keys set; titles stay in their original language")
     budget = int(raw.get("max_translations_per_run", 40))
     new_items = []
+    seen_titles = {_title_key(i): i["id"] for i in store.items if i.get("title_original")}
     for item in candidates:
         if store.has(item["id"]) or any(i["id"] == item["id"] for i in new_items):
             continue
+        key = _title_key(item)
+        if item.get("title_original") and key in seen_titles:
+            # Same source, same day, same title (e.g. a DOF note printed in two editions):
+            # keep the record so it is never re-ingested, but never post it.
+            item.update(status="skipped", review_reason=f"duplicate title of {seen_titles[key]}",
+                        ingested_at=utc_now_iso(), posted={})
+            store.add(item)
+            log(f"skipped {item['id']}: duplicate title of {seen_titles[key]}")
+            continue
+        if item.get("title_original"):
+            seen_titles[key] = item["id"]
         translation_ok = True
         direction = _needs_translation(item)
         if direction:
@@ -113,6 +125,7 @@ def ingest(settings: Settings, store: Store, log=print) -> tuple[list[dict], lis
         store.add(item)
 
     # Retry items still missing a translation (a provider was down, or no key existed yet).
+    retranslated = []
     for item in store.items:
         if budget <= 0 or not providers:
             break
@@ -128,11 +141,35 @@ def ingest(settings: Settings, store: Store, log=print) -> tuple[list[dict], lis
         if text:
             item[f"title_{tgt}"] = text
             item["status"], item["review_reason"] = _status(item, True, settings.publish_mode)
+            retranslated.append(item)
             log(f"retranslated {item['id']} via {meta['provider']} -> {item['status']}")
 
     store.state["last_ingest_at"] = utc_now_iso()
     store.state["last_ingest_errors"] = errors
+    store.state["last_retranslated"] = [i["id"] for i in retranslated]
     return new_items, errors
+
+
+def _title_key(item: dict) -> tuple:
+    from .facts import normalize
+    return (item.get("source"), item.get("published"), normalize(item.get("title_original") or ""))
+
+
+def retranslate(store: Store, ids: list[str]) -> list[str]:
+    """Clear the machine translation so the next ingest redoes it (e.g. after a glossary fix)."""
+    changed = []
+    for item_id in ids:
+        item = store.get(item_id)
+        if not item or item.get("templated"):
+            continue
+        target = "es" if item.get("lang_original") == "en" else "en"
+        item[f"title_{target}"] = None
+        item["translation"] = None
+        if item.get("status") == "ready":
+            item["status"] = "review"
+        item["review_reason"] = "retranslation requested"
+        changed.append(item_id)
+    return changed
 
 
 def approve(store: Store, ids: list[str], approve_all: bool = False) -> list[str]:

@@ -43,7 +43,7 @@
           "slug": "trade-representative-office-of-united-states",
           "label_en": "Office of the U.S. Trade Representative (USTR)",
           "label_es": "Oficina del Representante Comercial de EE. UU. (USTR)",
-          "require_any": ["mexico", "mexican", "usmca", "united states-mexico-canada", "section 301", "tariff", "duty", "duties", "9903."]
+          "require_any": ["mexico", "mexican", "usmca", "united states-mexico-canada", "9903.05"]
         },
         {
           "slug": "u-s-customs-and-border-protection",

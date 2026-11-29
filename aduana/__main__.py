@@ -46,14 +46,20 @@ def _notify(settings, text: str) -> None:
 
 def cmd_ingest(settings, store, args) -> int:
     new_items, errors = pipeline.ingest(settings, store)
+    retranslated = set(store.state.get("last_retranslated", []))
     review = [i for i in new_items if i["status"] == "review"]
+    review += [i for i in store.by_status("review") if i["id"] in retranslated and i not in review]
     print(f"ingest: {len(new_items)} new, {len(review)} waiting for review, {len(errors)} source errors")
     for err in errors:
         print(f"  ! {err}")
     if review:
         lines = [f"{len(review)} item(s) waiting for review / en revisión:"]
-        lines += [f"• {i['id']}: {i.get('review_reason')}\n  {i['url']}" for i in review[:15]]
-        lines.append(f"Approve: run {_actions_url(settings)} with approve_ids (or 'all').")
+        for i in review[:12]:
+            lines.append(f"• {i['id']} ({i.get('review_reason')})")
+            lines.append(f"  EN: {(i.get('title_en') or '—')[:160]}")
+            lines.append(f"  ES: {(i.get('title_es') or '—')[:160]}")
+            lines.append(f"  {i['url']}")
+        lines.append(f"Approve: run {_actions_url(settings)} with approve_ids (ids or 'all'); reject_ids to skip.")
         _notify(settings, "\n".join(lines))
     if errors:
         _notify(settings, "Source errors during ingest:\n" + "\n".join(errors)[:3500])
@@ -69,6 +75,11 @@ def cmd_approve(settings, store, args) -> int:
 
 def cmd_reject(settings, store, args) -> int:
     print(f"skipped: {pipeline.reject(store, _ids(args.ids)) or 'none'}")
+    return 0
+
+
+def cmd_retranslate(settings, store, args) -> int:
+    print(f"queued for retranslation: {pipeline.retranslate(store, _ids(args.ids)) or 'none'}")
     return 0
 
 
@@ -145,6 +156,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("ingest")
     p = sub.add_parser("approve"); p.add_argument("ids", nargs="*"); p.add_argument("--all", action="store_true")
     p = sub.add_parser("reject"); p.add_argument("ids", nargs="+")
+    p = sub.add_parser("retranslate"); p.add_argument("ids", nargs="+")
     sub.add_parser("build")
     p = sub.add_parser("post"); p.add_argument("--only", nargs="*")
     p = sub.add_parser("digest"); p.add_argument("--force", action="store_true")
@@ -159,7 +171,8 @@ def main(argv: list[str] | None = None) -> int:
     settings = load_settings()
     store = Store(settings.data_dir)
     handler = {
-        "ingest": cmd_ingest, "approve": cmd_approve, "reject": cmd_reject, "build": cmd_build,
+        "ingest": cmd_ingest, "approve": cmd_approve, "reject": cmd_reject,
+        "retranslate": cmd_retranslate, "build": cmd_build,
         "post": cmd_post, "digest": cmd_digest, "notify-failure": cmd_notify_failure,
         "tokens": cmd_tokens, "status": cmd_status, "run": cmd_run,
     }[args.command]

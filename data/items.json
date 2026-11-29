@@ -36,7 +36,7 @@
     }
    ]
   },
-  "status": "review",
+  "status": "skipped",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-29T00:23:51+00:00",
   "posted": {}
@@ -251,7 +251,7 @@
     }
    ]
   },
-  "status": "review",
+  "status": "skipped",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-28T06:15:07+00:00",
   "posted": {}
@@ -270,7 +270,7 @@
   "doc_number": "5805623",
   "title_original": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
   "lang_original": "es",
-  "title_en": "Final resolution of the administrative review procedure of the countervailing duties imposed on imports of flat-coated steels originating in the Socialist Republic of Vietnam, regardless of the country of origin.",
+  "title_en": null,
   "title_es": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
   "facts": {
    "edition_en": "Evening edition",
@@ -281,19 +281,9 @@
   "topics": [
    "ad-cvd"
   ],
-  "translation": {
-   "provider": "gemini",
-   "validated": true,
-   "attempts": [
-    {
-     "provider": "gemini",
-     "ok": true,
-     "reason": "ok"
-    }
-   ]
-  },
+  "translation": null,
   "status": "review",
-  "review_reason": "publish_mode=review",
+  "review_reason": "retranslation requested",
   "ingested_at": "2026-11-28T06:15:07+00:00",
   "posted": {}
  },
@@ -333,7 +323,7 @@
     }
    ]
   },
-  "status": "review",
+  "status": "skipped",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-11-28T06:15:07+00:00",
   "posted": {}

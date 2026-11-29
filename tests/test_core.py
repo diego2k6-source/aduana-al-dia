@@ -84,6 +84,11 @@ class FederalRegisterTests(unittest.TestCase):
                    agencies=[{"slug": "international-trade-administration"}])
         self.assertIsNone(federal_register.to_item(doc, RAW))
 
+    def test_ustr_action_on_other_country_excluded(self):
+        doc = dict(FR_DOC, title="Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's "
+                   "Acts, Policies, and Practices; Unfair, Preferential Tariffs", abstract="Tariffs on products of Brazil.")
+        self.assertIsNone(federal_register.to_item(doc, RAW))
+
     def test_procurement_excluded(self):
         doc = dict(FR_DOC, title="Government Procurement Thresholds Under USMCA")
         self.assertIsNone(federal_register.to_item(doc, RAW))
@@ -191,6 +196,35 @@ class RetranslateTests(unittest.TestCase):
                 pipeline.ingest(s, store, log=lambda *_: None)
             self.assertEqual(store.get("fr:2026-16001")["status"], "ready")
             self.assertEqual(store.get("fr:2026-16001")["title_es"], good)
+
+
+class DuplicateAndGlossaryTests(unittest.TestCase):
+    def test_same_day_duplicate_title_is_skipped(self):
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            s = settings(Path(tmp))
+            s.raw = dict(RAW, sources={k: dict(v, enabled=(k == "dof")) for k, v in RAW["sources"].items()})
+            store = Store(s.data_dir)
+            payload = {"NotasMatutinas": [dict(DofTests.PAYLOAD["NotasMatutinas"][1])],
+                       "NotasVespertinas": [dict(DofTests.PAYLOAD["NotasMatutinas"][1], codNota=5805999)]}
+            with mock.patch("aduana.sources.dof.fetch_day", return_value=payload):
+                pipeline.ingest(s, store, log=lambda *_: None)
+            self.assertNotEqual(store.get("dof:5805300")["status"], "skipped")
+            self.assertEqual(store.get("dof:5805999")["status"], "skipped")
+            self.assertIn("dof:5805300", store.get("dof:5805999")["review_reason"])
+
+    def test_retranslate_clears_target_title(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Store(Path(tmp))
+            store.add({"id": "dof:1", "lang_original": "es", "title_en": "x", "status": "ready"})
+            self.assertEqual(pipeline.retranslate(store, ["dof:1"]), ["dof:1"])
+            self.assertIsNone(store.get("dof:1")["title_en"])
+            self.assertEqual(store.get("dof:1")["status"], "review")
+
+    def test_prompt_carries_glossary(self):
+        from aduana.translate import _system_prompt
+        self.assertIn('"país de procedencia" -> "country of shipment"', _system_prompt("es", "en"))
+        self.assertIn('"USMCA" -> "T-MEC"', _system_prompt("en", "es"))
 
 
 class PipelineStatusTests(unittest.TestCase):
