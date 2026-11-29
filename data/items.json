@@ -14,7 +14,7 @@
   "title_original": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
   "lang_original": "en",
   "title_en": "Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
-  "title_es": null,
+  "title_es": "Solicitud de comentarios sobre la modificación propuesta de la acción de la Sección 301 relativa a los actos, políticas y prácticas de Brasil relacionados con el comercio digital y los servicios de pago electrónico; aranceles desfavorables y preferenciales; aplicación de la ley anticorrupción; protección de la propiedad intelectual; acceso al mercado del etanol; y deforestación ilegal",
   "facts": {
    "effective_on": null,
    "comments_close_on": null,
@@ -26,9 +26,15 @@
    "tariffs"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
@@ -50,7 +56,7 @@
   "title_original": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
   "lang_original": "en",
   "title_en": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
-  "title_es": null,
+  "title_es": "Mayor divulgación de importaciones para la visibilidad de la cadena de suministro; prórroga del plazo para comentarios",
   "facts": {
    "effective_on": "2026-09-02",
    "comments_close_on": "2027-01-15",
@@ -61,9 +67,15 @@
    "customs"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
@@ -85,7 +97,7 @@
   "title_original": "Agency Information Collection Activities; Revision; Exportation of Used Self-Propelled Vehicles",
   "lang_original": "en",
   "title_en": "Agency Information Collection Activities; Revision; Exportation of Used Self-Propelled Vehicles",
-  "title_es": null,
+  "title_es": "Actividades de recopilación de información de la agencia; Revisión; Exportación de vehículos automotores usados",
   "facts": {
    "effective_on": null,
    "comments_close_on": null,
@@ -96,9 +108,15 @@
    "customs"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
@@ -120,7 +138,7 @@
   "title_original": "Extending Deadlines for Submissions by Importers of Automobiles Qualifying for Preferential Tariff Treatment Under the USMCA To Determine U.S. Content",
   "lang_original": "en",
   "title_en": "Extending Deadlines for Submissions by Importers of Automobiles Qualifying for Preferential Tariff Treatment Under the USMCA To Determine U.S. Content",
-  "title_es": null,
+  "title_es": "Prórroga de los plazos para la presentación de documentos por parte de importadores de automóviles que califican para trato arancelario preferencial bajo el T-MEC para determinar el contenido estadounidense",
   "facts": {
    "effective_on": null,
    "comments_close_on": "2026-11-27",
@@ -133,9 +151,15 @@
    "mexico"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
@@ -157,7 +181,7 @@
   "title_original": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
   "lang_original": "en",
   "title_en": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
-  "title_es": null,
+  "title_es": "Acuerdo entre Estados Unidos, México y Canadá (T-MEC), Artículo 10.12: Revisión de Panel Binacional: Notificación de Solicitud de Revisión de Panel",
   "facts": {
    "effective_on": null,
    "comments_close_on": null,
@@ -173,9 +197,15 @@
    "mexico"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
@@ -197,7 +227,7 @@
   "title_original": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
   "lang_original": "en",
   "title_en": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
-  "title_es": null,
+  "title_es": "Acuerdo entre Estados Unidos, México y Canadá (T-MEC), Artículo 10.12: Revisión de Panel Binacional: Notificación de Solicitud de Revisión de Panel",
   "facts": {
    "effective_on": null,
    "comments_close_on": null,
@@ -211,9 +241,15 @@
    "mexico"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
@@ -234,7 +270,7 @@
   "doc_number": "5805623",
   "title_original": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
   "lang_original": "es",
-  "title_en": null,
+  "title_en": "Final resolution of the administrative review procedure of the countervailing duties imposed on imports of flat-coated steels originating in the Socialist Republic of Vietnam, regardless of the country of origin.",
   "title_es": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
   "facts": {
    "edition_en": "Evening edition",
@@ -246,9 +282,15 @@
    "ad-cvd"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
@@ -269,7 +311,7 @@
   "doc_number": "5805815",
   "title_original": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
   "lang_original": "es",
-  "title_en": null,
+  "title_en": "Final resolution of the administrative review procedure of the countervailing duties imposed on imports of flat-coated steels originating in the Socialist Republic of Vietnam, regardless of the country of origin.",
   "title_es": "Resolución final del procedimiento administrativo de revisión de las cuotas compensatorias impuestas a las importaciones de aceros planos recubiertos originarias de la República Socialista de Vietnam, independientemente del país de procedencia.",
   "facts": {
    "edition_en": "Evening edition",
@@ -281,9 +323,15 @@
    "ad-cvd"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
-   "attempts": []
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
   },
   "status": "review",
   "review_reason": "publish_mode=review",
