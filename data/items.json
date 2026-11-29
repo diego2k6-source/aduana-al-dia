@@ -339,6 +339,10 @@
    "telegram": {
     "at": "2026-11-29T04:58:50+00:00",
     "id": "7"
+   },
+   "bluesky": {
+    "at": "2026-11-29T22:13:47+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3iahqcabc2q"
    }
   },
   "approved_at": "2026-11-29T04:28:39+00:00"
