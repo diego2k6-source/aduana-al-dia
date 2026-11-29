@@ -87,6 +87,25 @@ def render(items: list[dict], lang_pref: str, settings: Settings, unsubscribe_ur
     return subject, html, text
 
 
+def message_payload(settings: Settings, sub: dict, subject: str, html: str, text: str) -> dict:
+    """Brevo transactional payload with the headers Gmail/Yahoo expect from bulk senders."""
+    s = settings.secrets
+    payload = {
+        "sender": {"email": s["DIGEST_FROM_EMAIL"], "name": s.get("DIGEST_FROM_NAME") or settings.brand["name"]},
+        "to": [{"email": sub["email"]}],
+        "subject": subject,
+        "htmlContent": html,
+        "textContent": text,
+        "headers": {
+            "List-Unsubscribe": f"<{sub['unsubscribe_url']}>",
+            "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",  # RFC 8058 one-click
+        },
+    }
+    if s.get("DIGEST_REPLY_TO"):
+        payload["replyTo"] = {"email": s["DIGEST_REPLY_TO"], "name": payload["sender"]["name"]}
+    return payload
+
+
 def send(settings: Settings, store: Store, force: bool = False, log=print) -> int:
     s = settings.secrets
     needed = ["WORKER_URL", "INTERNAL_API_TOKEN", "BREVO_API_KEY", "DIGEST_FROM_EMAIL", "BUSINESS_POSTAL_ADDRESS"]
@@ -115,14 +134,8 @@ def send(settings: Settings, store: Store, force: bool = False, log=print) -> in
             log(f"digest (dry run): would send '{subject}' to subscriber #{sent + 1}")
             sent += 1
             continue
-        http.post_json("https://api.brevo.com/v3/smtp/email", {
-            "sender": {"email": s["DIGEST_FROM_EMAIL"], "name": s.get("DIGEST_FROM_NAME") or settings.brand["name"]},
-            "to": [{"email": sub["email"]}],
-            "subject": subject,
-            "htmlContent": html,
-            "textContent": text,
-            "headers": {"List-Unsubscribe": f"<{sub['unsubscribe_url']}>"},
-        }, headers={"api-key": s["BREVO_API_KEY"]})
+        http.post_json("https://api.brevo.com/v3/smtp/email", message_payload(settings, sub, subject, html, text),
+                       headers={"api-key": s["BREVO_API_KEY"]})
         sent += 1
     if len(subscribers) > DAILY_SEND_CAP:
         log(f"digest: WARNING {len(subscribers)} subscribers exceeds the free cap of {DAILY_SEND_CAP}/day")

@@ -45,6 +45,7 @@ jobs:
       WORKER_URL: ${{ vars.WORKER_URL }}
       DIGEST_FROM_EMAIL: ${{ vars.DIGEST_FROM_EMAIL }}
       DIGEST_FROM_NAME: ${{ vars.DIGEST_FROM_NAME }}
+      DIGEST_REPLY_TO: ${{ vars.DIGEST_REPLY_TO }}
       PAYMENT_LINK_URL: ${{ vars.PAYMENT_LINK_URL }}
       CUSTOMER_PORTAL_URL: ${{ vars.CUSTOMER_PORTAL_URL }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
