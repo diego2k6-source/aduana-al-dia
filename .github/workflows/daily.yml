@@ -18,6 +18,11 @@ on:
         description: "Override publish mode for this run: review | hold-failures | auto"
         required: false
         default: ""
+      force_digest:
+        description: "Send the email digest now (ignores the morning window and once-a-day limit)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -63,6 +68,7 @@ jobs:
       CF_DEPLOY_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       APPROVE_IDS: ${{ inputs.approve_ids }}
       REJECT_IDS: ${{ inputs.reject_ids }}
+      FORCE_DIGEST: ${{ inputs.force_digest }}
 
     steps:
       - uses: actions/checkout@v5
@@ -98,7 +104,8 @@ jobs:
           command: deploy --assets site --name ${{ vars.CF_SITE_NAME }} --compatibility-date 2026-11-01
 
       - name: Email digest (paid subscribers)
-        run: python -m aduana digest
+        run: |
+          if [ "$FORCE_DIGEST" = "true" ]; then python -m aduana digest --force; else python -m aduana digest; fi
 
       - name: Post to social platforms
         run: python -m aduana post
