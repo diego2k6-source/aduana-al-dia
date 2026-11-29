@@ -56,12 +56,25 @@ export async function verifyStripeSignature(rawBody, header, secret, toleranceSe
   return sigs.some((s) => safeEqual(s, expected));
 }
 
-function languageFrom(session) {
-  // Payment Link custom field (dropdown) with key "idioma" or "language": en | es | both
+// Maps a dropdown value to en | es | both. The Stripe dashboard derives option values
+// from their labels (e.g. "English", "Español", "Both / Ambos"), so be lenient.
+export function normalizeLang(value) {
+  const s = String(value || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
+  if (!s) return null;
+  if (/both|ambos|bilingu/.test(s)) return "both";
+  if (/^(es|esp|spanish|espanol)/.test(s)) return "es";
+  if (/^(en|eng|english|ingles)/.test(s)) return "en";
+  return null;
+}
+
+export function languageFrom(session) {
   const fields = session.custom_fields || [];
-  const field = fields.find((f) => f.key === "idioma" || f.key === "language");
-  const value = field?.dropdown?.value || session.metadata?.lang || "both";
-  return ["en", "es", "both"].includes(value) ? value : "both";
+  const named = fields.filter((f) => /idioma|lang/i.test(String(f.key || "")));
+  for (const f of [...named, ...fields]) {
+    const lang = normalizeLang(f.dropdown?.value);
+    if (lang) return lang;
+  }
+  return normalizeLang(session.metadata?.lang) || "both";
 }
 
 async function stripeWebhook(request, env) {
