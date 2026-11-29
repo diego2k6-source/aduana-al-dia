@@ -9,7 +9,7 @@ from __future__ import annotations
 from html import escape
 
 from . import http
-from .compose import LABELS, fact_lines, item_page_url, title
+from .compose import LABELS, fact_lines, title
 from .config import Settings
 from .dates import fmt, now_local, today_local, utc_now_iso
 from .store import Store
@@ -37,16 +37,16 @@ def _section(item: dict, lang: str, settings: Settings) -> tuple[str, str]:
     text, fallback = title(item, lang)
     note = f" {LABELS[lang]['fallback']}" if fallback else ""
     facts = fact_lines(item, lang)
+    # Link only to the official source: links to shared hosting domains (*.workers.dev)
+    # are a strong spam signal, and the official record is what readers need anyway.
     link = item["url"]
-    page = item_page_url(item, settings.site_url)
     html = (
         f'<tr><td style="padding:14px 0;border-bottom:1px solid #e3e7ee">'
         f'<div style="font-weight:700;font-size:16px;color:#0e1e36">{escape(text)}'
         f'<span style="color:#5b6778;font-weight:400;font-size:13px">{escape(note)}</span></div>'
         f'<div style="font-size:14px;color:#1d2430;margin-top:4px">{"<br>".join(escape(f) for f in facts)}</div>'
         f'<div style="font-size:13px;margin-top:6px"><a href="{escape(link)}">{LABELS[lang]["source"]}</a>'
-        + (f' · <a href="{escape(page)}">{"Ver ficha" if lang == "es" else "View card"}</a>' if page != link else "")
-        + "</div></td></tr>"
+        "</div></td></tr>"
     )
     plain = f"- {text}{note}\n  " + "\n  ".join(facts) + f"\n  {link}\n"
     return html, plain
