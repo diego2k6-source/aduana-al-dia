@@ -1,6 +1,6 @@
 {
- "last_ingest_at": "2026-11-29T04:28:41+00:00",
+ "last_ingest_at": "2026-11-29T04:53:15+00:00",
  "last_ingest_errors": [],
- "last_command": "post",
+ "last_command": "ingest",
  "last_retranslated": []
 }
