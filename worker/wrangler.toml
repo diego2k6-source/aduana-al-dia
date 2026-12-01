@@ -6,7 +6,7 @@ compatibility_date = "2026-11-01"
 # Public URL of this Worker (used to build unsubscribe links), e.g. https://aduana-al-dia-api.<you>.workers.dev
 PUBLIC_URL = "https://aduana-al-dia-api.dprad2k6.workers.dev"
 # Stripe customer portal link (Settings > Billing > Customer portal), optional
-CUSTOMER_PORTAL_URL = "https://billing.stripe.com/p/login/test_28E6oHcokgBx9V4alyfbq00"
+CUSTOMER_PORTAL_URL = "https://billing.stripe.com/p/login/6oUfZa9EN21m7LubAN3oA00"
 
 [[d1_databases]]
 binding = "DB"
