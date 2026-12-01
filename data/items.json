@@ -36,10 +36,20 @@
     }
    ]
   },
-  "status": "review",
+  "status": "ready",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-12-01T15:30:18+00:00",
-  "posted": {}
+  "posted": {
+   "telegram": {
+    "at": "2026-12-01T22:13:16+00:00",
+    "id": "9"
+   },
+   "bluesky": {
+    "at": "2026-12-01T22:13:21+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3nbesnuvs2r"
+   }
+  },
+  "approved_at": "2026-12-01T22:12:49+00:00"
  },
  {
   "id": "fr:2026-24370",
@@ -78,10 +88,20 @@
     }
    ]
   },
-  "status": "review",
+  "status": "ready",
   "review_reason": "publish_mode=review",
   "ingested_at": "2026-12-01T15:30:17+00:00",
-  "posted": {}
+  "posted": {
+   "telegram": {
+    "at": "2026-12-01T22:13:15+00:00",
+    "id": "8"
+   },
+   "bluesky": {
+    "at": "2026-12-01T22:13:19+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3nbeqhftc2q"
+   }
+  },
+  "approved_at": "2026-12-01T22:12:49+00:00"
  },
  {
   "id": "fr:2026-24369",
