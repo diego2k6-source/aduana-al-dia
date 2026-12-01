@@ -79,7 +79,12 @@ export function languageFrom(session) {
 
 async function stripeWebhook(request, env) {
   const raw = await request.text();
-  const ok = await verifyStripeSignature(raw, request.headers.get("stripe-signature"), env.STRIPE_WEBHOOK_SECRET);
+  const header = request.headers.get("stripe-signature");
+  // Test-mode and live-mode endpoints each have their own signing secret.
+  let ok = false;
+  for (const secret of [env.STRIPE_WEBHOOK_SECRET, env.STRIPE_WEBHOOK_SECRET_LIVE].filter(Boolean)) {
+    if (await verifyStripeSignature(raw, header, secret.trim())) { ok = true; break; }
+  }
   if (!ok) return new Response("Bad signature", { status: 400 });
   const event = JSON.parse(raw);
   const obj = event.data?.object || {};
@@ -90,11 +95,11 @@ async function stripeWebhook(request, env) {
     if (!email) return json({ received: true, note: "no email" });
     const plan = obj.metadata?.plan || obj.payment_link || "digest";
     await env.DB.prepare(
-      `INSERT INTO subscribers (email, stripe_customer_id, stripe_subscription_id, plan, lang, status, email_opt_out, created_at, updated_at)
-       VALUES (?1, ?2, ?3, ?4, ?5, 'active', 0, ?6, ?6)
+      `INSERT INTO subscribers (email, stripe_customer_id, stripe_subscription_id, plan, lang, status, email_opt_out, created_at, updated_at, livemode)
+       VALUES (?1, ?2, ?3, ?4, ?5, 'active', 0, ?6, ?6, ?7)
        ON CONFLICT(email) DO UPDATE SET stripe_customer_id=?2, stripe_subscription_id=?3, plan=?4, lang=?5,
-         status='active', email_opt_out=0, updated_at=?6`
-    ).bind(email, obj.customer || null, obj.subscription || null, plan, languageFrom(obj), now).run();
+         status='active', email_opt_out=0, updated_at=?6, livemode=?7`
+    ).bind(email, obj.customer || null, obj.subscription || null, plan, languageFrom(obj), now, event.livemode ? 1 : 0).run();
   } else if (event.type === "customer.subscription.updated" || event.type === "customer.subscription.deleted") {
     const status = event.type === "customer.subscription.deleted" ? "canceled" : obj.status;
     await env.DB.prepare(

@@ -16,6 +16,7 @@ database_id = "2896b9ac-d9be-487e-9844-88b9aec9f354"
 migrations_dir = "migrations"
 
 # Secrets (never in this file):
-#   npx wrangler secret put STRIPE_WEBHOOK_SECRET
+#   npx wrangler secret put STRIPE_WEBHOOK_SECRET        (test-mode endpoint)
+#   npx wrangler secret put STRIPE_WEBHOOK_SECRET_LIVE   (live-mode endpoint)
 #   npx wrangler secret put INTERNAL_API_TOKEN
 #   npx wrangler secret put UNSUB_SECRET
