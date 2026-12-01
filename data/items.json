@@ -1,5 +1,122 @@
 [
  {
+  "id": "dof:5806111",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5806111&fecha=01/12/2026",
+  "published": "2026-12-01",
+  "agency_en": "Mexico's Ministry of Finance (SHCP)",
+  "agency_es": "Secretaría de Hacienda y Crédito Público (SHCP)",
+  "doc_type_en": "Morning edition",
+  "doc_type_es": "Edición matutina",
+  "doc_number": "5806111",
+  "title_original": "Acuerdo por el que se adscribe funcionalmente una Unidad Administrativa de la Agencia Nacional de Aduanas de México.",
+  "lang_original": "es",
+  "title_en": "Agreement functionally assigning an Administrative Unit of the National Customs Agency of Mexico.",
+  "title_es": "Acuerdo por el que se adscribe funcionalmente una Unidad Administrativa de la Agencia Nacional de Aduanas de México.",
+  "facts": {
+   "edition_en": "Morning edition",
+   "edition_es": "Edición matutina",
+   "page": 25,
+   "hts_codes": []
+  },
+  "topics": [
+   "customs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-12-01T15:30:18+00:00",
+  "posted": {}
+ },
+ {
+  "id": "fr:2026-24370",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24370/united-states-mexico-canada-agreement-usmca-article-1012-binational-panel-review-notice-of",
+  "published": "2026-12-01",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24370",
+  "title_original": "United States Mexico Canada Agreement (USMCA), Article 10.12; Binational Panel Review: Notice of Completion of Panel Review",
+  "lang_original": "en",
+  "title_en": "United States Mexico Canada Agreement (USMCA), Article 10.12; Binational Panel Review: Notice of Completion of Panel Review",
+  "title_es": "Tratado entre México, Estados Unidos y Canadá (T-MEC), Artículo 10.12; Revisión por Panel Binacional: Aviso de Conclusión de la Revisión por Panel",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24370.pdf"
+  },
+  "topics": [
+   "usmca",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "review",
+  "review_reason": "publish_mode=review",
+  "ingested_at": "2026-12-01T15:30:17+00:00",
+  "posted": {}
+ },
+ {
+  "id": "fr:2026-24369",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24369/united-states-mexico-canada-agreement-usmca-article-1012-binational-panel-review-notice-of",
+  "published": "2026-12-01",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24369",
+  "title_original": "United States Mexico Canada Agreement (USMCA), Article 10.12; Binational Panel Review: Notice of Completion of Panel Review",
+  "lang_original": "en",
+  "title_en": "United States Mexico Canada Agreement (USMCA), Article 10.12; Binational Panel Review: Notice of Completion of Panel Review",
+  "title_es": null,
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24369.pdf"
+  },
+  "topics": [
+   "usmca",
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "status": "skipped",
+  "review_reason": "duplicate title of fr:2026-24370",
+  "ingested_at": "2026-12-01T15:30:17+00:00",
+  "posted": {}
+ },
+ {
   "id": "fr:2026-24231",
   "source": "federal_register",
   "source_label_en": "Federal Register",
