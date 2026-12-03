@@ -1,5 +1,108 @@
 [
  {
+  "id": "fr:2026-24471",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24471/gas-powered-pressure-washers-from-thailand-institution-of-antidumping-and-countervailing-duty",
+  "published": "2026-12-03",
+  "agency_en": "U.S. International Trade Commission (USITC)",
+  "agency_es": "Comisión de Comercio Internacional de EE. UU. (USITC)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24471",
+  "title_original": "Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+  "lang_original": "en",
+  "title_en": "Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+  "title_es": "Lavadoras a presión impulsadas por gas de Tailandia, inicio de investigaciones antidumping y sobre derechos compensatorios y programación de las investigaciones de la fase preliminar",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [
+    "8424.30.90"
+   ],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24471.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-03T15:46:31+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-03T15:47:01+00:00",
+    "id": "11"
+   },
+   "bluesky": {
+    "at": "2026-12-03T15:47:05+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3rmpx7rlb2i"
+   }
+  }
+ },
+ {
+  "id": "fr:2026-24487",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24487/extension-of-import-restrictions-imposed-on-archaeological-and-ethnological-material-of-bolivia",
+  "published": "2026-12-03",
+  "agency_en": "U.S. Customs and Border Protection (CBP)",
+  "agency_es": "Oficina de Aduanas y Protección Fronteriza (CBP)",
+  "doc_type_en": "Rule",
+  "doc_type_es": "Regla definitiva",
+  "doc_number": "2026-24487",
+  "title_original": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+  "lang_original": "en",
+  "title_en": "Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+  "title_es": "Prórroga de las restricciones a la importación impuestas sobre material arqueológico y etnológico de Bolivia",
+  "facts": {
+   "effective_on": "2026-12-04",
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24487.pdf"
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-03T15:46:20+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-03T15:46:59+00:00",
+    "id": "10"
+   },
+   "bluesky": {
+    "at": "2026-12-03T15:47:03+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3rmpv3lfe2n"
+   }
+  }
+ },
+ {
   "id": "dof:5806111",
   "source": "dof",
   "source_label_en": "Diario Oficial de la Federación (Mexico)",
