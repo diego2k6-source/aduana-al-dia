@@ -22,6 +22,17 @@ def matches(text: str, keywords: list[str]) -> list[str]:
     return [kw for kw in keywords if _pattern(kw).search(norm)]
 
 
+@lru_cache(maxsize=1024)
+def _word(keyword: str) -> re.Pattern:
+    return re.compile(r"(?<![a-z0-9])" + re.escape(normalize(keyword)) + r"(?![a-z0-9])")
+
+
+def matches_words(text: str, keywords: list[str]) -> list[str]:
+    """Whole-word/phrase match (used for country names: 'Mali' must not match 'malicious')."""
+    norm = normalize(text)
+    return [kw for kw in keywords if _word(kw).search(norm)]
+
+
 def is_excluded(text: str, settings_raw: dict) -> bool:
     return bool(matches(text, settings_raw.get("exclude_keywords", [])))
 

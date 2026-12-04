@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from .. import http
 from ..facts import hts_codes
-from ..relevance import is_excluded, matches, topics_for
+from ..relevance import is_excluded, matches, matches_words, topics_for
 
 API = "https://www.federalregister.gov/api/v1/documents.json"
 FIELDS = [
@@ -38,6 +38,17 @@ def fetch_raw(agency_slugs: list[str], since_iso: str) -> list[dict]:
     return results
 
 
+def is_relevant(text: str, agency: dict, cfg: dict, title: str = "") -> bool:
+    """Keep a document if it names Mexico/USMCA (require_any), or, for agencies with
+    broad_any, if its TITLE is about imports/exports/customs and it does not single out
+    another country (general rules that apply to every importer)."""
+    if not agency.get("require_any") or matches(text, agency["require_any"]):
+        return True
+    if agency.get("broad_any") and matches(title or text, agency["broad_any"]):
+        return not matches_words(text, cfg.get("other_countries", []))
+    return False
+
+
 def to_item(doc: dict, settings_raw: dict) -> dict | None:
     cfg = settings_raw["sources"]["federal_register"]
     agencies_cfg = {a["slug"]: a for a in cfg["agencies"]}
@@ -50,7 +61,7 @@ def to_item(doc: dict, settings_raw: dict) -> dict | None:
     text = " ".join(filter(None, [title, doc.get("abstract"), doc.get("action")]))
     if not title or is_excluded(text, settings_raw):
         return None
-    if agency.get("require_any") and not matches(text, agency["require_any"]):
+    if not is_relevant(text, agency, cfg, title):
         return None
 
     doc_type = doc.get("type") or ""

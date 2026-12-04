@@ -89,6 +89,34 @@ class FederalRegisterTests(unittest.TestCase):
                    "Acts, Policies, and Practices; Unfair, Preferential Tariffs", abstract="Tariffs on products of Brazil.")
         self.assertIsNone(federal_register.to_item(doc, RAW))
 
+    def test_usitc_case_on_other_country_excluded(self):
+        doc = dict(FR_DOC, title="Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations",
+                   abstract="Investigations under the Tariff Act of 1930; products are provided for in the Harmonized Tariff Schedule of the United States.",
+                   agencies=[{"slug": "international-trade-commission"}])
+        self.assertIsNone(federal_register.to_item(doc, RAW))
+
+    def test_cbp_import_rule_on_other_country_excluded(self):
+        doc = dict(FR_DOC, title="Extension of Import Restrictions Imposed on Archaeological and Ethnological Material of Bolivia",
+                   abstract="This document amends CBP regulations to reflect the extension of import restrictions on material from Bolivia.",
+                   agencies=[{"slug": "u-s-customs-and-border-protection"}])
+        self.assertIsNone(federal_register.to_item(doc, RAW))
+
+    def test_cbp_general_import_rule_kept(self):
+        doc = dict(FR_DOC, title="Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
+                   abstract="CBP is extending the comment period for the proposed rule on import data disclosures by importers of record.",
+                   agencies=[{"slug": "u-s-customs-and-border-protection"}])
+        self.assertIsNotNone(federal_register.to_item(doc, RAW))
+
+    def test_country_words_need_whole_word(self):
+        from aduana.relevance import matches_words
+        self.assertEqual(matches_words("A malicious entry filed in the United States", ["mali", "united kingdom"]), [])
+        self.assertEqual(matches_words("Material of Bolivia", ["bolivia"]), ["bolivia"])
+
+    def test_cbp_mexico_rule_kept(self):
+        doc = dict(FR_DOC, title="Land Border Crossing Requirements for Commercial Trucks from Mexico", abstract="",
+                   agencies=[{"slug": "u-s-customs-and-border-protection"}])
+        self.assertIsNotNone(federal_register.to_item(doc, RAW))
+
     def test_procurement_excluded(self):
         doc = dict(FR_DOC, title="Government Procurement Thresholds Under USMCA")
         self.assertIsNone(federal_register.to_item(doc, RAW))

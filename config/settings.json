@@ -5,7 +5,11 @@
     "tagline_es": "Cambios en reglas de comercio EE. UU.–México para el corredor Laredo. Solo hechos, en inglés y español.",
     "disclaimer_en": "Facts only. Not legal or customs advice. Verify at the official source.",
     "disclaimer_es": "Solo hechos. No es asesoría legal ni aduanal. Verifique en la fuente oficial.",
-    "hashtags": ["#AduanaAlDia", "#Laredo", "#ComercioExterior"]
+    "hashtags": [
+      "#AduanaAlDia",
+      "#Laredo",
+      "#ComercioExterior"
+    ]
   },
   "site_url": "",
   "timezone": "America/Chicago",
@@ -15,25 +19,78 @@
   "max_translations_per_run": 40,
   "post_max_age_days": 5,
   "digest": {
-    "local_send_window": [6, 11],
+    "local_send_window": [
+      6,
+      11
+    ],
     "price_label_en": "Daily email digest: $49/month",
     "price_label_es": "Resumen diario por correo: $49 USD/mes"
   },
   "topics": {
-    "usmca": ["usmca", "united states-mexico-canada", "t-mec", "tmec"],
-    "section-301": ["section 301", "seccion 301"],
-    "section-232": ["section 232", "seccion 232"],
-    "chapter-99": ["9903.", "chapter 99", "capitulo 99"],
-    "ad-cvd": ["antidumping", "countervailing", "cuota compensatoria", "cuotas compensatorias", "dumping"],
-    "immex": ["immex", "maquiladora"],
-    "carta-porte": ["carta porte"],
-    "tariffs": ["tariff", "duty", "duties", "arancel", "aranceles", "ligie", "impuestos generales de importacion"],
-    "customs": ["customs", "aduana", "aduanas", "anam", "pedimento", "comercio exterior"],
-    "mexico": ["mexico", "mexican"]
+    "usmca": [
+      "usmca",
+      "united states-mexico-canada",
+      "t-mec",
+      "tmec"
+    ],
+    "section-301": [
+      "section 301",
+      "seccion 301"
+    ],
+    "section-232": [
+      "section 232",
+      "seccion 232"
+    ],
+    "chapter-99": [
+      "9903.",
+      "chapter 99",
+      "capitulo 99"
+    ],
+    "ad-cvd": [
+      "antidumping",
+      "countervailing",
+      "cuota compensatoria",
+      "cuotas compensatorias",
+      "dumping"
+    ],
+    "immex": [
+      "immex",
+      "maquiladora"
+    ],
+    "carta-porte": [
+      "carta porte"
+    ],
+    "tariffs": [
+      "tariff",
+      "duty",
+      "duties",
+      "arancel",
+      "aranceles",
+      "ligie",
+      "impuestos generales de importacion"
+    ],
+    "customs": [
+      "customs",
+      "aduana",
+      "aduanas",
+      "anam",
+      "pedimento",
+      "comercio exterior"
+    ],
+    "mexico": [
+      "mexico",
+      "mexican"
+    ]
   },
   "exclude_keywords": [
-    "procurement", "solicitation", "contract award", "government contract", "sam.gov",
-    "licitacion", "adquisiciones", "obra publica"
+    "procurement",
+    "solicitation",
+    "contract award",
+    "government contract",
+    "sam.gov",
+    "licitacion",
+    "adquisiciones",
+    "obra publica"
   ],
   "sources": {
     "federal_register": {
@@ -43,48 +100,282 @@
           "slug": "trade-representative-office-of-united-states",
           "label_en": "Office of the U.S. Trade Representative (USTR)",
           "label_es": "Oficina del Representante Comercial de EE. UU. (USTR)",
-          "require_any": ["mexico", "mexican", "usmca", "united states-mexico-canada", "9903.05"]
+          "require_any": [
+            "mexico",
+            "mexican",
+            "usmca",
+            "united states-mexico-canada",
+            "9903.05"
+          ]
         },
         {
           "slug": "u-s-customs-and-border-protection",
           "label_en": "U.S. Customs and Border Protection (CBP)",
           "label_es": "Oficina de Aduanas y Protección Fronteriza (CBP)",
-          "require_any": ["mexico", "mexican", "usmca", "united states-mexico-canada", "tariff", "duty", "duties", "9903.", "entry", "import", "export", "trade", "land border", "commercial"]
+          "require_any": [
+            "mexico",
+            "mexican",
+            "usmca",
+            "united states-mexico-canada",
+            "9903.05",
+            "section 232",
+            "land border",
+            "southern border",
+            "carta porte"
+          ],
+          "broad_any": [
+            "import",
+            "importer",
+            "export",
+            "entry",
+            "entries",
+            "customs",
+            "tariff",
+            "duty",
+            "duties",
+            "de minimis",
+            "trade",
+            "bond"
+          ]
         },
         {
           "slug": "international-trade-administration",
           "label_en": "International Trade Administration (ITA)",
           "label_es": "Administración de Comercio Internacional (ITA)",
-          "require_any": ["mexico", "mexican", "usmca", "united states-mexico-canada"]
+          "require_any": [
+            "mexico",
+            "mexican",
+            "usmca",
+            "united states-mexico-canada"
+          ]
         },
         {
           "slug": "international-trade-commission",
           "label_en": "U.S. International Trade Commission (USITC)",
           "label_es": "Comisión de Comercio Internacional de EE. UU. (USITC)",
-          "require_any": ["mexico", "mexican", "usmca", "united states-mexico-canada", "harmonized tariff schedule"]
+          "require_any": [
+            "mexico",
+            "mexican",
+            "usmca",
+            "united states-mexico-canada",
+            "9903.05",
+            "section 232",
+            "land border",
+            "southern border",
+            "carta porte"
+          ]
         },
         {
           "slug": "industry-and-security-bureau",
           "label_en": "Bureau of Industry and Security (BIS)",
           "label_es": "Oficina de Industria y Seguridad (BIS)",
-          "require_any": ["mexico", "mexican", "section 232", "usmca"]
+          "require_any": [
+            "mexico",
+            "mexican",
+            "section 232",
+            "usmca"
+          ]
         }
+      ],
+      "other_countries": [
+        "afghanistan",
+        "albania",
+        "algeria",
+        "angola",
+        "argentina",
+        "armenia",
+        "australia",
+        "austria",
+        "azerbaijan",
+        "bahamas",
+        "bahrain",
+        "bangladesh",
+        "belarus",
+        "belgium",
+        "belize",
+        "benin",
+        "bhutan",
+        "bolivia",
+        "bosnia",
+        "botswana",
+        "brazil",
+        "brunei",
+        "bulgaria",
+        "burma",
+        "burkina faso",
+        "burundi",
+        "cambodia",
+        "cameroon",
+        "canada",
+        "chile",
+        "china",
+        "colombia",
+        "congo",
+        "costa rica",
+        "cote d'ivoire",
+        "croatia",
+        "cuba",
+        "cyprus",
+        "czech republic",
+        "denmark",
+        "dominican republic",
+        "ecuador",
+        "egypt",
+        "el salvador",
+        "eritrea",
+        "estonia",
+        "eswatini",
+        "ethiopia",
+        "fiji",
+        "finland",
+        "france",
+        "gabon",
+        "gambia",
+        "germany",
+        "ghana",
+        "greece",
+        "guatemala",
+        "guinea",
+        "guyana",
+        "haiti",
+        "honduras",
+        "hong kong",
+        "hungary",
+        "iceland",
+        "india",
+        "indonesia",
+        "iran",
+        "iraq",
+        "ireland",
+        "israel",
+        "italy",
+        "jamaica",
+        "japan",
+        "kazakhstan",
+        "kenya",
+        "korea",
+        "kosovo",
+        "kuwait",
+        "kyrgyzstan",
+        "laos",
+        "latvia",
+        "lebanon",
+        "lesotho",
+        "liberia",
+        "libya",
+        "lithuania",
+        "luxembourg",
+        "madagascar",
+        "malawi",
+        "malaysia",
+        "maldives",
+        "mali",
+        "malta",
+        "mauritania",
+        "mauritius",
+        "moldova",
+        "mongolia",
+        "montenegro",
+        "morocco",
+        "mozambique",
+        "myanmar",
+        "namibia",
+        "nepal",
+        "netherlands",
+        "new zealand",
+        "nicaragua",
+        "niger",
+        "nigeria",
+        "north macedonia",
+        "norway",
+        "oman",
+        "pakistan",
+        "panama",
+        "papua new guinea",
+        "paraguay",
+        "peru",
+        "philippines",
+        "poland",
+        "portugal",
+        "qatar",
+        "romania",
+        "russia",
+        "rwanda",
+        "saudi arabia",
+        "senegal",
+        "serbia",
+        "sierra leone",
+        "singapore",
+        "slovakia",
+        "slovenia",
+        "somalia",
+        "south africa",
+        "spain",
+        "sri lanka",
+        "sudan",
+        "suriname",
+        "sweden",
+        "switzerland",
+        "syria",
+        "taiwan",
+        "tajikistan",
+        "tanzania",
+        "thailand",
+        "togo",
+        "trinidad and tobago",
+        "tunisia",
+        "türkiye",
+        "turkey",
+        "turkmenistan",
+        "uganda",
+        "ukraine",
+        "united arab emirates",
+        "united kingdom",
+        "uruguay",
+        "uzbekistan",
+        "venezuela",
+        "vietnam",
+        "yemen",
+        "zambia",
+        "zimbabwe",
+        "european union"
       ]
     },
     "dof": {
       "enabled": true,
       "strong_keywords": [
-        "arancel", "aranceles", "comercio exterior", "aduana", "aduanas", "immex", "carta porte",
-        "cuota compensatoria", "cuotas compensatorias", "t-mec", "tratado entre los estados unidos mexicanos, los estados unidos de america y canada",
-        "ligie", "impuestos generales de importacion", "agencia nacional de aduanas", "reglas generales de comercio exterior",
-        "cupo", "cupos", "permiso previo de importacion", "programa de promocion sectorial", "prosec", "padron de importadores"
+        "arancel",
+        "aranceles",
+        "comercio exterior",
+        "aduana",
+        "aduanas",
+        "immex",
+        "carta porte",
+        "cuota compensatoria",
+        "cuotas compensatorias",
+        "t-mec",
+        "tratado entre los estados unidos mexicanos, los estados unidos de america y canada",
+        "ligie",
+        "impuestos generales de importacion",
+        "agencia nacional de aduanas",
+        "reglas generales de comercio exterior",
+        "cupo",
+        "cupos",
+        "permiso previo de importacion",
+        "programa de promocion sectorial",
+        "prosec",
+        "padron de importadores"
       ],
       "publish_titles": true
     },
     "hts": {
       "enabled": true,
-      "search_keywords": ["9903.05"],
-      "watch_prefixes": ["9903.05"],
+      "search_keywords": [
+        "9903.05"
+      ],
+      "watch_prefixes": [
+        "9903.05"
+      ],
       "max_removed_ratio": 0.5
     }
   }
