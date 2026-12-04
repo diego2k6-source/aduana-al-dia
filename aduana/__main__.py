@@ -86,9 +86,7 @@ def cmd_retranslate(settings, store, args) -> int:
 def cmd_unpost(settings, store, args) -> int:
     errors = social.unpost(settings, store, _ids(args.ids))
     if errors:
-        _notify(settings, "Unpost errors:
-" + "
-".join(errors)[:3500])
+        _notify(settings, "Unpost errors:\n" + "\n".join(errors)[:3500])
         return 1
     return 0
 

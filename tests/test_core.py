@@ -255,6 +255,17 @@ class DuplicateAndGlossaryTests(unittest.TestCase):
         self.assertIn('"USMCA" -> "T-MEC"', _system_prompt("en", "es"))
 
 
+class CliTests(unittest.TestCase):
+    def test_every_module_compiles_and_cli_parses(self):
+        import compileall, io, contextlib
+        from pathlib import Path
+        root = Path(__file__).resolve().parent.parent / "aduana"
+        self.assertTrue(compileall.compile_dir(str(root), quiet=1, force=True))
+        import aduana.__main__ as cli
+        with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit):
+            cli.main(["--help"])
+
+
 class PipelineStatusTests(unittest.TestCase):
     def test_modes(self):
         item = {"id": "x"}
