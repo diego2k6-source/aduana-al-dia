@@ -257,10 +257,11 @@ class DuplicateAndGlossaryTests(unittest.TestCase):
 
 class CliTests(unittest.TestCase):
     def test_every_module_compiles_and_cli_parses(self):
-        import compileall, io, contextlib
+        import io, contextlib
         from pathlib import Path
         root = Path(__file__).resolve().parent.parent / "aduana"
-        self.assertTrue(compileall.compile_dir(str(root), quiet=1, force=True))
+        for path in root.rglob("*.py"):  # syntax check in memory (no .pyc writes)
+            compile(path.read_text(encoding="utf-8"), str(path), "exec")
         import aduana.__main__ as cli
         with contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit):
             cli.main(["--help"])
