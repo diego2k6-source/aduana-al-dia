@@ -38,17 +38,19 @@
     }
    ]
   },
-  "status": "ready",
-  "review_reason": null,
+  "status": "skipped",
+  "review_reason": "removed by owner (off-topic)",
   "ingested_at": "2026-12-03T15:46:31+00:00",
   "posted": {
    "telegram": {
     "at": "2026-12-03T15:47:01+00:00",
-    "id": "11"
+    "id": "11",
+    "deleted_at": "2026-12-04T14:43:26+00:00"
    },
    "bluesky": {
     "at": "2026-12-03T15:47:05+00:00",
-    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3rmpx7rlb2i"
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3rmpx7rlb2i",
+    "deleted_at": "2026-12-04T14:43:27+00:00"
    }
   }
  },
@@ -88,17 +90,19 @@
     }
    ]
   },
-  "status": "ready",
-  "review_reason": null,
+  "status": "skipped",
+  "review_reason": "removed by owner (off-topic)",
   "ingested_at": "2026-12-03T15:46:20+00:00",
   "posted": {
    "telegram": {
     "at": "2026-12-03T15:46:59+00:00",
-    "id": "10"
+    "id": "10",
+    "deleted_at": "2026-12-04T14:43:28+00:00"
    },
    "bluesky": {
     "at": "2026-12-03T15:47:03+00:00",
-    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3rmpv3lfe2n"
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n3rmpv3lfe2n",
+    "deleted_at": "2026-12-04T14:43:28+00:00"
    }
   }
  },
