@@ -57,3 +57,14 @@ def post(ctx) -> str:
         "repo": session["did"], "collection": "app.bsky.feed.post", "record": record,
     }, headers=auth)
     return data.get("uri", "")
+
+
+def delete(secrets: dict, uri: str) -> None:
+    """Delete a post by its at:// URI (at://did/app.bsky.feed.post/rkey)."""
+    session = http.post_json(f"{PDS}/com.atproto.server.createSession", {
+        "identifier": secrets["BSKY_HANDLE"], "password": secrets["BSKY_APP_PASSWORD"],
+    })
+    rkey = uri.rsplit("/", 1)[-1]
+    http.post_json(f"{PDS}/com.atproto.repo.deleteRecord", {
+        "repo": session["did"], "collection": "app.bsky.feed.post", "rkey": rkey,
+    }, headers={"Authorization": f"Bearer {session['accessJwt']}"})

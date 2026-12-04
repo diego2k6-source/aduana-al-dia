@@ -84,3 +84,30 @@ def post_all(settings: Settings, store: Store, only: list[str] | None = None, lo
                 item["posted"][name] = {"at": utc_now_iso(), "id": str(post_id)}
             log(f"social[{name}] {'(dry run) ' if settings.dry_run else ''}posted {item['id']} -> {post_id}")
     return errors
+
+
+def unpost(settings: Settings, store: Store, ids: list[str], log=print) -> list[str]:
+    """Delete the bot's posts for these items where the platform allows it, and mark
+    the items skipped so the site and digest drop them. Returns error strings."""
+    errors = []
+    for item_id in ids:
+        item = store.get(item_id)
+        if not item:
+            errors.append(f"{item_id}: not found")
+            continue
+        for name, info in list((item.get("posted") or {}).items()):
+            module = PLATFORMS.get(name)
+            if not module or not hasattr(module, "delete") or not module.enabled(settings.secrets):
+                log(f"unpost[{name}] {item_id}: no automatic delete; remove it by hand")
+                continue
+            try:
+                if not settings.dry_run:
+                    module.delete(settings.secrets, info["id"])
+                info["deleted_at"] = utc_now_iso()
+                log(f"unpost[{name}] deleted {item_id}")
+            except Exception as exc:
+                errors.append(f"{name} {item_id}: {exc}")
+                log(f"unpost[{name}] FAILED {item_id}: {str(exc)[:200]}")
+        item["status"] = "skipped"
+        item["review_reason"] = "removed by owner (off-topic)"
+    return errors

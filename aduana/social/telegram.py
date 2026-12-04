@@ -68,3 +68,9 @@ def notify(secrets: dict, text: str) -> bool:
         return False
     _call(token, "sendMessage", {"chat_id": chat, "text": text[:4000], "disable_web_page_preview": True})
     return True
+
+
+def delete(secrets: dict, message_id: str) -> None:
+    """Delete one of the bot's own channel posts (Telegram allows this within 48 hours)."""
+    _call(secrets["TELEGRAM_BOT_TOKEN"], "deleteMessage",
+          {"chat_id": secrets["TELEGRAM_CHANNEL_ID"], "message_id": int(message_id)})

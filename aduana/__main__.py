@@ -83,6 +83,16 @@ def cmd_retranslate(settings, store, args) -> int:
     return 0
 
 
+def cmd_unpost(settings, store, args) -> int:
+    errors = social.unpost(settings, store, _ids(args.ids))
+    if errors:
+        _notify(settings, "Unpost errors:
+" + "
+".join(errors)[:3500])
+        return 1
+    return 0
+
+
 def cmd_build(settings, store, args) -> int:
     site.build(settings, store)
     return 0
@@ -160,6 +170,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("approve"); p.add_argument("ids", nargs="*"); p.add_argument("--all", action="store_true")
     p = sub.add_parser("reject"); p.add_argument("ids", nargs="+")
     p = sub.add_parser("retranslate"); p.add_argument("ids", nargs="+")
+    p = sub.add_parser("unpost"); p.add_argument("ids", nargs="+")
     sub.add_parser("build")
     p = sub.add_parser("post"); p.add_argument("--only", nargs="*")
     p = sub.add_parser("digest"); p.add_argument("--force", action="store_true"); p.add_argument("--test-to", default="")
@@ -175,7 +186,7 @@ def main(argv: list[str] | None = None) -> int:
     store = Store(settings.data_dir)
     handler = {
         "ingest": cmd_ingest, "approve": cmd_approve, "reject": cmd_reject,
-        "retranslate": cmd_retranslate, "build": cmd_build,
+        "retranslate": cmd_retranslate, "unpost": cmd_unpost, "build": cmd_build,
         "post": cmd_post, "digest": cmd_digest, "notify-failure": cmd_notify_failure,
         "tokens": cmd_tokens, "status": cmd_status, "run": cmd_run,
     }[args.command]
