@@ -1,5 +1,55 @@
 [
  {
+  "id": "dof:5806775",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5806775&fecha=07/12/2026",
+  "published": "2026-12-07",
+  "agency_en": "Mexico's Ministry of Finance (SHCP)",
+  "agency_es": "Secretaría de Hacienda y Crédito Público (SHCP)",
+  "doc_type_en": "Morning edition",
+  "doc_type_es": "Edición matutina",
+  "doc_number": "5806775",
+  "title_original": "Cuarta Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2026 y Anexo 2.",
+  "lang_original": "es",
+  "title_en": "Fourth Resolution of Modifications to the General Foreign Trade Rules (RGCE) for 2026 and Annex 2.",
+  "title_es": "Cuarta Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2026 y Anexo 2.",
+  "facts": {
+   "edition_en": "Morning edition",
+   "edition_es": "Edición matutina",
+   "page": 86,
+   "hts_codes": []
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-07T14:35:28+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-07T14:35:51+00:00",
+    "id": "12"
+   },
+   "bluesky": {
+    "at": "2026-12-07T14:35:53+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n43kmdeqfc2d"
+   }
+  }
+ },
+ {
   "id": "fr:2026-24471",
   "source": "federal_register",
   "source_label_en": "Federal Register",
