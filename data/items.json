@@ -1,5 +1,45 @@
 [
  {
+  "id": "fr:2026-24885",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24885/request-for-applicants-for-appointment-to-the-commercial-customs-operations-advisory-committee-coac",
+  "published": "2026-12-08",
+  "agency_en": "U.S. Customs and Border Protection (CBP)",
+  "agency_es": "Oficina de Aduanas y Protección Fronteriza (CBP)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-24885",
+  "title_original": "Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (COAC)",
+  "lang_original": "en",
+  "title_en": "Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (COAC)",
+  "title_es": null,
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": "2027-01-07",
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24885.pdf"
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": null,
+   "validated": false,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "error": "HTTP 503 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high"
+    }
+   ]
+  },
+  "status": "review",
+  "review_reason": "translation missing or rejected by validator",
+  "ingested_at": "2026-12-08T14:31:36+00:00",
+  "posted": {}
+ },
+ {
   "id": "hts:9903.05.90:2026-12-07:93d35517",
   "source": "hts",
   "source_label_en": "Harmonized Tariff Schedule (USITC)",
