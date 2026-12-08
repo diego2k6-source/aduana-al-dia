@@ -1,5 +1,53 @@
 [
  {
+  "id": "hts:9903.05.90:2026-12-07:93d35517",
+  "source": "hts",
+  "source_label_en": "Harmonized Tariff Schedule (USITC)",
+  "source_label_es": "Tarifa Arancelaria Armonizada de EE. UU. (USITC)",
+  "url": "https://hts.usitc.gov/search?query=9903.05.90",
+  "published": "2026-12-07",
+  "agency_en": "U.S. International Trade Commission (USITC)",
+  "agency_es": "Comisión de Comercio Internacional de EE. UU. (USITC)",
+  "doc_type_en": "Tariff schedule change",
+  "doc_type_es": "Cambio en la tarifa arancelaria",
+  "doc_number": "9903.05.90",
+  "title_original": "HTS 9903.05.90 changed: Description",
+  "lang_original": "en",
+  "title_en": "HTS 9903.05.90 changed: Description",
+  "title_es": "Cambió HTS 9903.05.90: Descripción",
+  "templated": true,
+  "facts": {
+   "hts_codes": [
+    "9903.05.90"
+   ],
+   "hts_change": "changed",
+   "changes": [
+    {
+     "field": "description",
+     "old": "Articles of aluminum, of steel or of copper or derivative aluminum or steel articles; passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; parts of passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; medium- and heavy-duty vehicles; parts of medium- and heavy-duty vehicles; wood products; patented pharmaceutical articles; and semiconductor articles, as provided in subdivision (f) of U.S. note 52 to this subchapter",
+     "new": "Articles of aluminum, of steel or of copper or derivative aluminum or steel articles; passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; parts of passenger vehicles (sedans, sport utility vehicles, crossover utility vehicles, minivans and cargo vans) and light trucks; medium- and heavy-duty vehicles; parts of medium- and heavy-duty vehicles; wood products; patented pharmaceutical articles; semiconductor articles; and polysilicon, doped wafers and chemical compounds, photovoltaic cells and photovoltaic modules, as provided in subdivision (f) of U.S. note 52 to this subchapter"
+    }
+   ]
+  },
+  "topics": [
+   "chapter-99",
+   "tariffs"
+  ],
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-08T00:35:36+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-08T00:35:58+00:00",
+    "id": "13"
+   },
+   "bluesky": {
+    "at": "2026-12-08T00:36:00+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n44m5gdnfe23"
+   }
+  }
+ },
+ {
   "id": "dof:5806775",
   "source": "dof",
   "source_label_en": "Diario Oficial de la Federación (Mexico)",
