@@ -1,8 +1,10 @@
 {
- "last_ingest_at": "2026-12-08T14:31:43+00:00",
+ "last_ingest_at": "2026-12-09T07:57:59+00:00",
  "last_ingest_errors": [],
  "last_command": "post",
- "last_retranslated": [],
+ "last_retranslated": [
+  "fr:2026-24885"
+ ],
  "last_digest_date": "2026-12-08",
  "last_digest_at": "2026-12-08T14:32:07+00:00"
 }

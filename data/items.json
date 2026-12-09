@@ -14,7 +14,7 @@
   "title_original": "Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (COAC)",
   "lang_original": "en",
   "title_en": "Request for Applicants for Appointment to the Commercial Customs Operations Advisory Committee (COAC)",
-  "title_es": null,
+  "title_es": "Solicitud de candidatos para el nombramiento en el Comité Asesor de Operaciones Aduaneras Comerciales (COAC)",
   "facts": {
    "effective_on": null,
    "comments_close_on": "2027-01-07",
@@ -25,19 +25,29 @@
    "customs"
   ],
   "translation": {
-   "provider": null,
-   "validated": false,
+   "provider": "gemini",
+   "validated": true,
    "attempts": [
     {
      "provider": "gemini",
-     "error": "HTTP 503 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high"
+     "ok": true,
+     "reason": "ok"
     }
    ]
   },
-  "status": "review",
-  "review_reason": "translation missing or rejected by validator",
+  "status": "ready",
+  "review_reason": null,
   "ingested_at": "2026-12-08T14:31:36+00:00",
-  "posted": {}
+  "posted": {
+   "telegram": {
+    "at": "2026-12-09T07:58:21+00:00",
+    "id": "14"
+   },
+   "bluesky": {
+    "at": "2026-12-09T07:58:23+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n47vdegwhm2t"
+   }
+  }
  },
  {
   "id": "hts:9903.05.90:2026-12-07:93d35517",
