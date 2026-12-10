@@ -1,5 +1,57 @@
 [
  {
+  "id": "fr:2026-25118",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25118/heavy-walled-rectangular-pipes-and-tubes-from-mexico-preliminary-results-and-rescission-in-part-of",
+  "published": "2026-12-10",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25118",
+  "title_original": "Heavy Walled Rectangular Pipes and Tubes From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+  "lang_original": "en",
+  "title_en": "Heavy Walled Rectangular Pipes and Tubes From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+  "title_es": "Tubos y perfiles rectangulares de pared gruesa provenientes de México: Resultados preliminares y rescisión, en parte, de la revisión administrativa de la cuota compensatoria (antidumping); 2024-2025",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25118.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-10T11:34:57+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-10T11:35:21+00:00",
+    "id": "17"
+   },
+   "bluesky": {
+    "at": "2026-12-10T11:35:23+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4crwd2bkv2d"
+   }
+  }
+ },
+ {
   "id": "dof:5807127",
   "source": "dof",
   "source_label_en": "Diario Oficial de la Federación (Mexico)",
