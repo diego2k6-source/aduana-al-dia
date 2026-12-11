@@ -1,5 +1,55 @@
 [
  {
+  "id": "fr:2026-25197",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25197/new-date-for-the-spring-2027-customs-brokers-license-examination",
+  "published": "2026-12-11",
+  "agency_en": "U.S. Customs and Border Protection (CBP)",
+  "agency_es": "Oficina de Aduanas y Protección Fronteriza (CBP)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25197",
+  "title_original": "New Date for the Spring 2027 Customs Broker's License Examination",
+  "lang_original": "en",
+  "title_en": "New Date for the Spring 2027 Customs Broker's License Examination",
+  "title_es": "Nueva fecha para el examen de licencia de agente aduanal de la primavera de 2027",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25197.pdf"
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-11T12:20:42+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-11T12:21:09+00:00",
+    "id": "18"
+   },
+   "bluesky": {
+    "at": "2026-12-11T12:21:12+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4fex65q7o2l"
+   }
+  }
+ },
+ {
   "id": "fr:2026-25118",
   "source": "federal_register",
   "source_label_en": "Federal Register",
