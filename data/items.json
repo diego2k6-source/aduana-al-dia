@@ -1,5 +1,109 @@
 [
  {
+  "id": "fr:2026-25274",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25274/carbon-and-certain-alloy-steel-wire-rod-from-mexico-preliminary-results-and-partial-rescission-of",
+  "published": "2026-12-14",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25274",
+  "title_original": "Carbon and Certain Alloy Steel Wire Rod From Mexico: Preliminary Results and Partial Rescission of the Antidumping Duty Administrative Review; 2024-2025",
+  "lang_original": "en",
+  "title_en": "Carbon and Certain Alloy Steel Wire Rod From Mexico: Preliminary Results and Partial Rescission of the Antidumping Duty Administrative Review; 2024-2025",
+  "title_es": "Varilla de alambre de acero al carbono y de aleación determinada procedente de México: Resultados preliminares y rescisión parcial de la revisión administrativa de la cuota compensatoria (antidumping); 2024-2025",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25274.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-12T12:29:50+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-12T12:30:17+00:00",
+    "id": "20"
+   },
+   "bluesky": {
+    "at": "2026-12-12T12:30:22+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4hvwihqjw2n"
+   }
+  }
+ },
+ {
+  "id": "fr:2026-25373",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25373/certain-oil-country-tubular-goods-from-mexico-amended-final-results-of-antidumping-duty",
+  "published": "2026-12-14",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25373",
+  "title_original": "Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+  "lang_original": "en",
+  "title_en": "Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+  "title_es": "Determinaciones Finales Modificadas de la Revisión Administrativa de la Cuota Compensatoria (Antidumping) sobre Ciertos Tubos Petroleros (OCTG) de México; 2023-2024",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25373.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-12T12:29:49+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-12T12:30:16+00:00",
+    "id": "19"
+   },
+   "bluesky": {
+    "at": "2026-12-12T12:30:20+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4hvwfzfwy2d"
+   }
+  }
+ },
+ {
   "id": "fr:2026-25197",
   "source": "federal_register",
   "source_label_en": "Federal Register",
