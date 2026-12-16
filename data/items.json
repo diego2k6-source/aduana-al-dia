@@ -1,5 +1,106 @@
 [
  {
+  "id": "fr:2026-25552",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+  "published": "2026-12-16",
+  "agency_en": "Bureau of Industry and Security (BIS)",
+  "agency_es": "Oficina de Industria y Seguridad (BIS)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25552",
+  "title_original": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+  "lang_original": "en",
+  "title_en": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+  "title_es": "Aviso de solicitud de comentarios públicos sobre la investigación de seguridad nacional de la Sección 232 sobre las importaciones de baterías y sus derivados",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": "2027-01-06",
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25552.pdf"
+  },
+  "topics": [
+   "section-232"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-16T10:18:36+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-16T10:19:01+00:00",
+    "id": "24"
+   },
+   "bluesky": {
+    "at": "2026-12-16T10:19:05+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4rqhfpctw2v"
+   }
+  }
+ },
+ {
+  "id": "fr:2026-25558",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico",
+  "published": "2026-12-16",
+  "agency_en": "Office of the U.S. Trade Representative (USTR)",
+  "agency_es": "Oficina del Representante Comercial de EE. UU. (USTR)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25558",
+  "title_original": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+  "lang_original": "en",
+  "title_en": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+  "title_es": "Notificación de Determinación en la Investigación de la Sección 301 sobre Actos, Políticas y Prácticas de México Relativos a la Capacidad en Exceso Estructural y la Producción en los Sectores Manufactureros",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25558.pdf"
+  },
+  "topics": [
+   "section-301",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-16T10:18:35+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-16T10:18:59+00:00",
+    "id": "23"
+   },
+   "bluesky": {
+    "at": "2026-12-16T10:19:03+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4rqhe2sct26"
+   }
+  }
+ },
+ {
   "id": "dof:5807611",
   "source": "dof",
   "source_label_en": "Diario Oficial de la Federación (Mexico)",
