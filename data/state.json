@@ -1,7 +1,7 @@
 {
- "last_ingest_at": "2026-12-16T10:18:36+00:00",
+ "last_ingest_at": "2026-12-16T21:46:34+00:00",
  "last_ingest_errors": [
-  "hts: HTTP 403 for https://hts.usitc.gov/reststop/search?keyword=9903.05: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;hts&#46;usitc&#46;gov&#47;reststop&#47;search&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;b1813217&#46;1797416314&#46;4ba8fd2\n<P>https&#58;&#47;&#47;errors&"
+  "hts: HTTP 403 for https://hts.usitc.gov/reststop/search?keyword=9903.05: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;hts&#46;usitc&#46;gov&#47;reststop&#47;search&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;5685d817&#46;1797457594&#46;873d39\n<P>https&#58;&#47;&#47;errors&#"
  ],
  "last_command": "post",
  "last_retranslated": [],
