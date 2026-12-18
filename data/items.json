@@ -1,5 +1,108 @@
 [
  {
+  "id": "fr:2026-25747",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25747/mattresses-from-mexico-preliminary-results-and-rescission-in-part-of-antidumping-duty-administrative",
+  "published": "2026-12-18",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25747",
+  "title_original": "Mattresses From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+  "lang_original": "en",
+  "title_en": "Mattresses From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+  "title_es": "Colchones de México: Resultados Preliminares y Rescisión, en Parte, de la Revisión Administrativa de la Cuota Compensatoria (Antidumping); 2024-2025",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25747.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-18T18:08:57+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-18T18:09:21+00:00",
+    "id": "26"
+   },
+   "bluesky": {
+    "at": "2026-12-18T18:09:27+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4xlodcaf527"
+   }
+  }
+ },
+ {
+  "id": "fr:2026-25815",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25815/quarterly-irs-interest-rates-used-in-calculating-interest-on-overdue-accounts-and-refunds-of-customs",
+  "published": "2026-12-18",
+  "agency_en": "U.S. Customs and Border Protection (CBP)",
+  "agency_es": "Oficina de Aduanas y Protección Fronteriza (CBP)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25815",
+  "title_original": "Quarterly IRS Interest Rates Used in Calculating Interest on Overdue Accounts and Refunds of Customs Duties",
+  "lang_original": "en",
+  "title_en": "Quarterly IRS Interest Rates Used in Calculating Interest on Overdue Accounts and Refunds of Customs Duties",
+  "title_es": "Tasas de interés trimestrales del IRS utilizadas para calcular el interés sobre cuentas vencidas y devoluciones de aranceles aduaneros",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25815.pdf"
+  },
+  "topics": [
+   "tariffs",
+   "customs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-18T18:08:56+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-18T18:09:19+00:00",
+    "id": "25"
+   },
+   "bluesky": {
+    "at": "2026-12-18T18:09:24+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n4xloas5jn2n"
+   }
+  }
+ },
+ {
   "id": "fr:2026-25552",
   "source": "federal_register",
   "source_label_en": "Federal Register",
