@@ -1,5 +1,109 @@
 [
  {
+  "id": "fr:2026-25962",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25962/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-mexico-final-results-of",
+  "published": "2026-12-21",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25962",
+  "title_original": "Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review",
+  "lang_original": "en",
+  "title_en": "Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review",
+  "title_es": "Tubos y perfiles huecos soldados de acero al carbón de pared gruesa procedentes de México: Resultados finales del examen de circunstancias revocatorias de la cuota compensatoria (antidumping)",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25962.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-20T02:24:01+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-20T02:24:20+00:00",
+    "id": "27"
+   },
+   "bluesky": {
+    "at": "2026-12-20T02:24:24+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n52xscbtq32x"
+   }
+  }
+ },
+ {
+  "id": "fr:2026-25960",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25960/certain-freight-rail-couplers-and-parts-thereof-from-mexico-preliminary-results-and-rescission-in",
+  "published": "2026-12-21",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-25960",
+  "title_original": "Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+  "lang_original": "en",
+  "title_en": "Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+  "title_es": "Ciertos acopladores de fletes ferroviarios y partes de los mismos provenientes de México: Resultados preliminares y rescisión, en parte, de la revisión administrativa de cuota compensatoria (antidumping); 2024-2025",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25960.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-20T02:24:01+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-20T02:24:22+00:00",
+    "id": "28"
+   },
+   "bluesky": {
+    "at": "2026-12-20T02:24:27+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n52xsexsqh2v"
+   }
+  }
+ },
+ {
   "id": "fr:2026-25747",
   "source": "federal_register",
   "source_label_en": "Federal Register",
