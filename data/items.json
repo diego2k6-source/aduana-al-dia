@@ -1,5 +1,59 @@
 [
  {
+  "id": "fr:2026-26335",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26335/united-states-mexico-canada-agreement-usmca-article-1012-binational-panel-review-notice-of-request",
+  "published": "2026-12-28",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-26335",
+  "title_original": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
+  "lang_original": "en",
+  "title_en": "United States-Mexico-Canada Agreement (USMCA), Article 10.12: Binational Panel Review: Notice of Request for Panel Review",
+  "title_es": "Tratado entre México, Estados Unidos y Canadá (T-MEC), Artículo 10.12: Revisión por Panel Binacional: Notificación de Solicitud de Revisión por Panel",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [
+    "3904.10.03"
+   ],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26335.pdf"
+  },
+  "topics": [
+   "usmca",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-24T19:32:43+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-24T19:33:01+00:00",
+    "id": "32"
+   },
+   "bluesky": {
+    "at": "2026-12-24T19:33:04+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5gt5exygs24"
+   }
+  }
+ },
+ {
   "id": "fr:2026-26093",
   "source": "federal_register",
   "source_label_en": "Federal Register",
