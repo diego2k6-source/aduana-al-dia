@@ -1,5 +1,55 @@
 [
  {
+  "id": "dof:5809121",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809121&fecha=28/12/2026",
+  "published": "2026-12-28",
+  "agency_en": "Presidencia De La Republica",
+  "agency_es": "Presidencia De La Republica",
+  "doc_type_en": "Evening edition",
+  "doc_type_es": "Edición vespertina",
+  "doc_number": "5809121",
+  "title_original": "Decreto por el que se modifica el diverso por el que se exenta el pago de arancel de importación y se otorgan facilidades administrativas a diversas mercancías de la canasta básica y de consumo básico de las familias.",
+  "lang_original": "es",
+  "title_en": "Decree amending the decree that exempts the payment of the import tariff and grants administrative facilities to various goods of the basic basket and basic family consumption.",
+  "title_es": "Decreto por el que se modifica el diverso por el que se exenta el pago de arancel de importación y se otorgan facilidades administrativas a diversas mercancías de la canasta básica y de consumo básico de las familias.",
+  "facts": {
+   "edition_en": "Evening edition",
+   "edition_es": "Edición vespertina",
+   "page": 23,
+   "hts_codes": []
+  },
+  "topics": [
+   "tariffs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-29T04:58:22+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-29T04:58:42+00:00",
+    "id": "33"
+   },
+   "bluesky": {
+    "at": "2026-12-29T04:58:44+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5rumkhq552l"
+   }
+  }
+ },
+ {
   "id": "fr:2026-26335",
   "source": "federal_register",
   "source_label_en": "Federal Register",
