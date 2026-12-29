@@ -1,5 +1,105 @@
 [
  {
+  "id": "dof:5809159",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809159&fecha=29/12/2026",
+  "published": "2026-12-29",
+  "agency_en": "Mexico's Ministry of Economy (SE)",
+  "agency_es": "Secretaría de Economía (SE)",
+  "doc_type_en": "Morning edition",
+  "doc_type_es": "Edición matutina",
+  "doc_number": "5809159",
+  "title_original": "Acuerdo que modifica el diverso por el que la Secretaría de Economía emite reglas y criterios de carácter general en materia de comercio exterior.",
+  "lang_original": "es",
+  "title_en": "Agreement amending the agreement whereby the Ministry of Economy issues general rules and criteria on foreign trade.",
+  "title_es": "Acuerdo que modifica el diverso por el que la Secretaría de Economía emite reglas y criterios de carácter general en materia de comercio exterior.",
+  "facts": {
+   "edition_en": "Morning edition",
+   "edition_es": "Edición matutina",
+   "page": 581,
+   "hts_codes": []
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-29T20:48:42+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-29T20:49:03+00:00",
+    "id": "35"
+   },
+   "bluesky": {
+    "at": "2026-12-29T20:49:07+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5tjpxgylp2m"
+   }
+  }
+ },
+ {
+  "id": "dof:5809155",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026",
+  "published": "2026-12-29",
+  "agency_en": "Mexico's Ministry of Finance (SHCP)",
+  "agency_es": "Secretaría de Hacienda y Crédito Público (SHCP)",
+  "doc_type_en": "Morning edition",
+  "doc_type_es": "Edición matutina",
+  "doc_number": "5809155",
+  "title_original": "Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22.",
+  "lang_original": "es",
+  "title_en": "General Foreign Trade Rules (RGCE) for 2027 and its Annexes 13 and 22.",
+  "title_es": "Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22.",
+  "facts": {
+   "edition_en": "Morning edition",
+   "edition_es": "Edición matutina",
+   "page": 25,
+   "hts_codes": []
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-29T20:48:37+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-29T20:49:02+00:00",
+    "id": "34"
+   },
+   "bluesky": {
+    "at": "2026-12-29T20:49:05+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5tjpvtg2q2j"
+   }
+  }
+ },
+ {
   "id": "dof:5809121",
   "source": "dof",
   "source_label_en": "Diario Oficial de la Federación (Mexico)",
