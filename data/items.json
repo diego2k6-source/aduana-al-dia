@@ -1,5 +1,107 @@
 [
  {
+  "id": "fr:2026-26372",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26372/steel-concrete-reinforcing-bar-from-mexico-amended-final-results-of-antidumping-duty-administrative",
+  "published": "2026-12-29",
+  "agency_en": "International Trade Administration (ITA)",
+  "agency_es": "Administración de Comercio Internacional (ITA)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-26372",
+  "title_original": "Steel Concrete Reinforcing Bar From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+  "lang_original": "en",
+  "title_en": "Steel Concrete Reinforcing Bar From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+  "title_es": "Varilla de Acero Corrugada para Concreto de México: Resultados Finales Modificados de la Revisión Administrativa de la Cuota Compensatoria (antidumping); 2023-2024",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": null,
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26372.pdf"
+  },
+  "topics": [
+   "ad-cvd",
+   "tariffs",
+   "mexico"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-30T03:44:53+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-30T03:45:19+00:00",
+    "id": "37"
+   },
+   "bluesky": {
+    "at": "2026-12-30T03:45:24+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5uaydjvwe2j"
+   }
+  }
+ },
+ {
+  "id": "fr:2026-26454",
+  "source": "federal_register",
+  "source_label_en": "Federal Register",
+  "source_label_es": "Federal Register (Diario Oficial de EE. UU.)",
+  "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+  "published": "2026-12-29",
+  "agency_en": "Bureau of Industry and Security (BIS)",
+  "agency_es": "Oficina de Industria y Seguridad (BIS)",
+  "doc_type_en": "Notice",
+  "doc_type_es": "Aviso",
+  "doc_number": "2026-26454",
+  "title_original": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period",
+  "lang_original": "en",
+  "title_en": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period",
+  "title_es": "Aviso de solicitud de comentarios públicos sobre la investigación de seguridad nacional de la Sección 232 sobre las importaciones de baterías y sus derivados, prórroga del plazo para la presentación de comentarios",
+  "facts": {
+   "effective_on": null,
+   "comments_close_on": "2026-12-16",
+   "hts_codes": [],
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26454.pdf"
+  },
+  "topics": [
+   "section-232"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-30T03:44:52+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-30T03:45:18+00:00",
+    "id": "36"
+   },
+   "bluesky": {
+    "at": "2026-12-30T03:45:21+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5uayausk52h"
+   }
+  }
+ },
+ {
   "id": "dof:5809159",
   "source": "dof",
   "source_label_en": "Diario Oficial de la Federación (Mexico)",
