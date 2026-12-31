@@ -1,5 +1,105 @@
 [
  {
+  "id": "dof:5809992",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809992&fecha=31/12/2026",
+  "published": "2026-12-31",
+  "agency_en": "Mexico's Ministry of Economy (SE)",
+  "agency_es": "Secretaría de Economía (SE)",
+  "doc_type_en": "Morning edition",
+  "doc_type_es": "Edición matutina",
+  "doc_number": "5809992",
+  "title_original": "Resolución final del procedimiento administrativo de examen de vigencia de la cuota compensatoria impuesta a las importaciones de sosa cáustica líquida originarias de los Estados Unidos de América, independientemente del país de procedencia.",
+  "lang_original": "es",
+  "title_en": "Final resolution of the administrative procedure for the expiry review of the countervailing duties (cuotas compensatorias) imposed on imports of liquid caustic soda originating in the United States of America, regardless of the country of shipment.",
+  "title_es": "Resolución final del procedimiento administrativo de examen de vigencia de la cuota compensatoria impuesta a las importaciones de sosa cáustica líquida originarias de los Estados Unidos de América, independientemente del país de procedencia.",
+  "facts": {
+   "edition_en": "Morning edition",
+   "edition_es": "Edición matutina",
+   "page": 130,
+   "hts_codes": []
+  },
+  "topics": [
+   "ad-cvd"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-31T20:33:35+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-31T20:33:53+00:00",
+    "id": "40"
+   },
+   "bluesky": {
+    "at": "2026-12-31T20:33:58+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5yjsqa35x2g"
+   }
+  }
+ },
+ {
+  "id": "dof:5809989",
+  "source": "dof",
+  "source_label_en": "Diario Oficial de la Federación (Mexico)",
+  "source_label_es": "Diario Oficial de la Federación",
+  "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809989&fecha=31/12/2026",
+  "published": "2026-12-31",
+  "agency_en": "Mexico's Ministry of Finance (SHCP)",
+  "agency_es": "Secretaría de Hacienda y Crédito Público (SHCP)",
+  "doc_type_en": "Morning edition",
+  "doc_type_es": "Edición matutina",
+  "doc_number": "5809989",
+  "title_original": "Primera Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2027.",
+  "lang_original": "es",
+  "title_en": "First Resolution of Modifications to the General Foreign Trade Rules (RGCE) for 2027.",
+  "title_es": "Primera Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2027.",
+  "facts": {
+   "edition_en": "Morning edition",
+   "edition_es": "Edición matutina",
+   "page": 128,
+   "hts_codes": []
+  },
+  "topics": [
+   "customs"
+  ],
+  "translation": {
+   "provider": "gemini",
+   "validated": true,
+   "attempts": [
+    {
+     "provider": "gemini",
+     "ok": true,
+     "reason": "ok"
+    }
+   ]
+  },
+  "status": "ready",
+  "review_reason": null,
+  "ingested_at": "2026-12-31T20:33:34+00:00",
+  "posted": {
+   "telegram": {
+    "at": "2026-12-31T20:33:51+00:00",
+    "id": "39"
+   },
+   "bluesky": {
+    "at": "2026-12-31T20:33:56+00:00",
+    "id": "at://did:plc:wnf6qrglm2mzqp4zaurztrny/app.bsky.feed.post/3n5yjsnoul62k"
+   }
+  }
+ },
+ {
   "id": "dof:5809925",
   "source": "dof",
   "source_label_en": "Diario Oficial de la Federación (Mexico)",
